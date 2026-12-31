@@ -88,8 +88,8 @@
   -47.93
  ],
  "Praça do Cruzeiro": [
-  -15.81,
-  -47.942
+  -15.7836,
+  -47.9153
  ],
  "Auditório Master": [
   -15.798,
@@ -406,5 +406,41 @@
  "Espaço Oscar Niemeyer": [
   -15.8013,
   -47.8585
+ ],
+ "Arquivo Público do Distrito Federal": [
+  -15.7719,
+  -47.9109
+ ],
+ "Casa Velha do Gama": [
+  -15.9467,
+  -47.9853
+ ],
+ "Espaço Lucio Costa": [
+  -15.8011,
+  -47.8617
+ ],
+ "Instituto Histórico e Geográfico do DF": [
+  -15.8009,
+  -47.8977
+ ],
+ "Museu do Catetinho": [
+  -15.9476,
+  -47.9884
+ ],
+ "Memorial JK": [
+  -15.7842,
+  -47.9134
+ ],
+ "Museu Vivo da Memória Candanga": [
+  -15.8605,
+  -47.9574
+ ],
+ "Museu Histórico de Brasília (Museu da Cidade)": [
+  -15.8007,
+  -47.8618
+ ],
+ "Pedra Fundamental (Morro do Centenário)": [
+  -15.6853,
+  -47.6791
  ]
 }

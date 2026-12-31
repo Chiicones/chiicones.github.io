@@ -2,9 +2,9 @@
 {% block head %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>{% raw %}#capa-mapa{height:65vh;width:100%;position:relative;z-index:0}@media(max-width:700px){#capa-mapa{height:42vh}}{% endraw %}</style>{% endblock %}
 {% block content %}
-{% set eventos = articles|rejectattr('category.name','equalto','Blog')|list %}
+{% set eventos = articles|rejectattr('category.name','equalto','Blog')|rejectattr('category.name','equalto','Lugares')|list %}
 <div id="capa-mapa"></div>
-<div class="filter-bar"><button class="filter-btn filter-btn--active" id="quando">Só próximos</button></div>
+<div class="filter-bar"><button class="filter-btn filter-btn--active" id="quando">Só próximos</button> <button class="filter-btn" id="ver-lugares">◆ Lugares</button></div>
 <div class="filter-bar">
 <button class="filter-btn filter-btn--active" data-filter="todos">Todos</button>
 {% for nome in CATEGORIAS %}{% if eventos|selectattr('category.name','equalto',nome)|list %}<button class="filter-btn" data-filter="{{ nome }}">{{ nome }}</button>
@@ -22,6 +22,7 @@
 {% endfor %}
 <p class="filter-empty" id="filter-empty" style="display:none;">Nenhum evento encontrado para esta categoria.</p>
 </div></section>
+<div id="lugares-dados" hidden>{% for a in articles if a.category.name=='Lugares' and a.latlng %}<a href="{{ SITEURL }}/{{ a.url }}" data-ll="{{ a.latlng[0] }},{{ a.latlng[1] }}">{{ a.title }}</a>{% endfor %}</div>
 <script>
 (function(){
 var SUBS={{ SUBCATEGORIAS|tojson }};
@@ -33,6 +34,9 @@ cards.sort(function(a,b){return a.dataset.dia.localeCompare(b.dataset.dia)}).for
 function marcar(){pinos.clearLayers();var g={};cards.forEach(function(c){if(c.style.display!=='none'&&c.dataset.ll)(g[c.dataset.ll]=g[c.dataset.ll]||[]).push(c)});
 Object.keys(g).forEach(function(k){var box=document.createElement('div');box.style.cssText='max-height:180px;overflow:auto';g[k].forEach(function(c){var x=document.createElement('a');x.href=c.href;x.style.display='block';x.style.marginBottom='6px';x.textContent=c.querySelector('.ficha-card__title').textContent;box.appendChild(x)});
 L.circleMarker(k.split(',').map(Number),{radius:9+Math.min(g[k].length,8),weight:2,fillOpacity:.75}).bindPopup(box).addTo(pinos)})}
+var lugares=L.layerGroup();
+[].forEach.call(document.querySelectorAll('#lugares-dados a'),function(a){var x=document.createElement('a');x.href=a.href;x.textContent=a.textContent;L.circleMarker(a.dataset.ll.split(',').map(Number),{radius:8,color:'#b45309',fillColor:'#f59e0b',weight:3,fillOpacity:.9}).bindPopup(x).addTo(lugares)});
+var bl=document.getElementById('ver-lugares');bl.onclick=function(){var on=!mapa.hasLayer(lugares);if(on)lugares.addTo(mapa);else mapa.removeLayer(lugares);bl.classList.toggle('filter-btn--active',on)};
 var barra=document.getElementById('subfiltros'),cat='todos',sub='';
 function tem(c,s){return c.dataset.subs.indexOf('|'+s.toLowerCase()+'|')>-1}
 function mostrar(){var n=0;cards.forEach(function(c){var ok=(cat==='todos'||c.dataset.categoria===cat)&&(!sub||tem(c,sub))&&(!proximos||c.dataset.dia>=hoje);c.style.display=ok?'':'none';if(ok)n++});document.getElementById('filter-empty').style.display=n?'none':'block';marcar()}

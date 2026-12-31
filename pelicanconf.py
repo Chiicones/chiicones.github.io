@@ -28,7 +28,7 @@ DISPLAY_CATEGORIES_ON_MENU = False   # categorias demais poluem o menu
 MENUITEMS = [
     ('Eventos',  '/'),
     ('Agenda',   '/agenda.html'),
-    ('Mapa',     '/mapa.html'),
+    ('Roteiros', '/roteiros.html'),
     ('Busca',    '/pages/busca.html'),
     ('Blog',     '/blog.html'),
     ('Sobre',    '/pages/sobre.html'),

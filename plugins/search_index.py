@@ -10,6 +10,8 @@ def generate_search_index(generator):
     articles = []
     for article in generator.articles:
         article.latlng = LOCAIS.get(str(getattr(article, 'local', '') or ''))
+        if article.category.name == 'Lugares':
+            continue
         articles.append({
             'title': article.title,
             'url': article.url,

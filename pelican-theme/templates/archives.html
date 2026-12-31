@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% set dates = dates|rejectattr('category.name','equalto','Lugares')|list %}
 
 {% block title %}Agenda — {{ SITENAME }}{% endblock %}
 
