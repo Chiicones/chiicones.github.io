@@ -1,6 +1,6 @@
 ﻿Title: Quando Não Fui Primavera
 Date: 2026-04-17
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, dança, poesia, teatro nacional, 17-04-2026, 18-04-2026
 Local: Teatro Nacional de Brasília
 Data: 17 e 18 de abril de 2026

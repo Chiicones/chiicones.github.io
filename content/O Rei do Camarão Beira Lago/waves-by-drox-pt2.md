@@ -1,6 +1,6 @@
 ﻿Title: Waves By Drox Pt.2
 Date: 2026-04-25
-Category: Show
+Category: Música
 Tags: sábado, show, o-rei-do-camarao-beira-lago, 20260425
 Local: O Rei do Camarão Beira Lago
 Data: Sábado, 25/04/2026

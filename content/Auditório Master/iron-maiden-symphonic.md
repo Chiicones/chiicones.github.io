@@ -1,6 +1,6 @@
 ﻿Title: Iron Maiden Symphonic
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: rock, heavy metal, iron maiden, tributo, orquestra, ulysses centro de convenções, 18-04-2026
 Local: Auditório Master
 Data: 18 de abril de 2026

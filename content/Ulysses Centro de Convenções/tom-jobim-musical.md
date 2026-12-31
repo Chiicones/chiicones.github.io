@@ -1,6 +1,6 @@
 ﻿Title: Tom Jobim Musical
 Date: 2026-04-17
-Category: Musical
+Category: Teatro e Palco
 Tags: musical, tom jobim, bossa nova, vinicius de moraes, joão gilberto, ulysses centro de convenções, 17-04-2026, 19-04-2026
 Local: Ulysses Centro de Convenções
 Data: 17 a 19 de abril de 2026

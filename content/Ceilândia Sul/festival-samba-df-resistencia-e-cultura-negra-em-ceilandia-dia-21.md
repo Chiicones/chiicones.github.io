@@ -1,7 +1,7 @@
 ﻿Title: Festival Samba DF — Resistência e Cultura Negra em Ceilândia - dia 21
 Date: 2026-03-21
-Category: Festival
-Tags: samba, pagode, cultura negra, ceilândia, gratuito, dia da eliminação da discriminação racial, 21-03-2026
+Category: Festas e Festivais
+Tags: samba, pagode, cultura negra, ceilândia, gratuito, dia da eliminação da discriminação racial, 21-03-2026, Festival Cultural
 Local: Ceilândia Sul
 Data: 21/03/2026
 Horario: A partir das 12h (dia 21)

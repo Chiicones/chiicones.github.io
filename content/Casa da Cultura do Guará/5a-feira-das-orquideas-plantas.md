@@ -1,6 +1,6 @@
 ﻿Title: 5ª Feira das Orquídeas & Plantas
 Date: 2026-04-17
-Category: Feira
+Category: Feiras
 Tags: orquídeas, plantas, jardinagem, feira, casa da cultura do guará, gratuito, 17-04-2026, 19-04-2026
 Local: Casa da Cultura do Guará
 Data: 17 a 19 de abril de 2026

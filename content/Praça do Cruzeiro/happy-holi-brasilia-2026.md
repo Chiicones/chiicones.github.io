@@ -1,7 +1,7 @@
 ﻿Title: Happy Holi Brasília 2026
 Date: 2026-04-17
-Category: Festival
-Tags: festival, cores, open bar, música eletrônica, praça do cruzeiro, 18-04-2026
+Category: Festas e Festivais
+Tags: festival, cores, open bar, música eletrônica, praça do cruzeiro, 18-04-2026, Festival Cultural
 Local: Praça do Cruzeiro
 Data: 18 de abril de 2026
 Horario: A partir das 14h

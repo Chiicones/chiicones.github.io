@@ -1,6 +1,6 @@
 ﻿Title: Diogo Nogueira — Turnê Infinito Samba
 Date: 2026-04-13
-Category: Show
+Category: Música
 Tags: samba, diogo nogueira, orquestra, hamilton de holanda, ulysses centro de convenções, 10-04-2026
 Local: Ulysses Centro de Converções
 Data: 10 de abril de 2026

@@ -1,6 +1,6 @@
 ﻿Title: Fábio Jr. — Turnê "Bem Mais Que os Meus 20 e Poucos Anos" em Brasília
 Date: 2026-03-20
-Category: Show
+Category: Música
 Tags: mpb, romântico, show, centro de convenções, ingresso pago, 20-03-2026
 Local: Ulysses Centro de Convenções
 Data: 20/03/2026

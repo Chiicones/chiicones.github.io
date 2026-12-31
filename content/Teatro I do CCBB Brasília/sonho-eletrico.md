@@ -1,6 +1,6 @@
 ﻿Title: Sonho Elétrico
 Date: 2026-04-17
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, ccbb, sonho elétrico, 03-05-2026
 Local: Teatro I do CCBB Brasília
 Data: Até 3 de maio de 2026

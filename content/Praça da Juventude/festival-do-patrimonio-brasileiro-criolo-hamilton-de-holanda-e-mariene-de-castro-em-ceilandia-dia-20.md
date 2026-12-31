@@ -1,7 +1,7 @@
 ﻿Title: Festival do Patrimônio Brasileiro — Criolo, Hamilton de Holanda e Mariene de Castro em Ceilândia - dia 20
 Date: 2026-03-20
-Category: Festival
-Tags: cultura popular, patrimônio imaterial, gratuito, ceilândia, hip hop, choro, samba, 20-03-2026
+Category: Festas e Festivais
+Tags: cultura popular, patrimônio imaterial, gratuito, ceilândia, hip hop, choro, samba, 20-03-2026, Festival Cultural
 Local: Praça da Juventude
 Data: 20/03/2026
 Horario: A partir das 16h

@@ -1,6 +1,6 @@
 ﻿Title: Afroquinta
 Date: 2026-04-23
-Category: Afro
+Category: Festas e Festivais
 Tags: quinta, afro, damasio-estetica-e-lavagem-de-veiculos, 20260423
 Local: Damásio Estética e Lavagem de Veículos
 Data: Quinta, 23/04/2026

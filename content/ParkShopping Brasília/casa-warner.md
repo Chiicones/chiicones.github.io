@@ -1,6 +1,6 @@
 ﻿Title: Casa Warner
 Date: 2026-04-17
-Category: Exposição
+Category: Exposições e Museus
 Tags: exposição, warner bros, batman, harry potter, looney tunes, supergirl, parkshopping, 17-04-2026
 Local: ParkShopping Brasília
 Data: A partir de 17 de abril de 2026

@@ -2,9 +2,9 @@
 
 Date: 05-21-2026
 
-Category: Palestra
+Category: Palestras e Oficinas
 
-Tags: pixel show, animação, debates, networking, criatividade, live arts, 21-05-2026, 22-05-2026, 23-05-2026
+Tags: pixel show, animação, debates, networking, criatividade, live arts, 21-05-2026, 22-05-2026, 23-05-2026, Palestra
 
 Local: Mane Garrincha
 

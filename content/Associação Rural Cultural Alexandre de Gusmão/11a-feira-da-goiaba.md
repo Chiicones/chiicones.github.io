@@ -1,7 +1,7 @@
 ﻿Title: 11ª Feira da Goiaba
 Date: 2026-04-13
-Category: Festa
-Tags: feira, goiaba, shows, henry freitas, zezo, murilo huff, eduardo costa, brazlândia, 12-04-2026
+Category: Festas e Festivais
+Tags: feira, goiaba, shows, henry freitas, zezo, murilo huff, eduardo costa, brazlândia, 12-04-2026, Festa
 Local: Associação Rural Cultural Alexandre de Gusmão
 Data: Até 12 de abril de 2026
 Horario: Sexta a partir das 18h | Sábado e domingo a partir das 10h

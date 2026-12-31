@@ -1,6 +1,6 @@
 ﻿Title: PH & Michel no Festival da Cerveja
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: sertanejo, ph & michel, festival da cerveja, worlld brasília, gratuito, 18-04-2026
 Local: Worlld Brasília
 Data: 18 de abril de 2026

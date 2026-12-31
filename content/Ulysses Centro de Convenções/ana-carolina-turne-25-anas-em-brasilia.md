@@ -1,6 +1,6 @@
 ﻿Title: Ana Carolina — Turnê "25 Anas" em Brasília
 Date: 2026-03-21
-Category: Show
+Category: Música
 Tags: mpb, pop, show, 25 anos de carreira, centro de convenções, ingresso pago, 21-03-2026
 Local: Ulysses Centro de Convenções
 Data: 21/03/2026
