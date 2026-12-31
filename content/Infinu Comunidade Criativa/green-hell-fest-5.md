@@ -1,6 +1,6 @@
 ﻿Title: Green Hell Fest 5
 Date: 2026-04-26
-Category: Metal
+Category: Música
 Tags: domingo, metal, infinu-comunidade-criativa, 20260426
 Local: Infinu Comunidade Criativa
 Data: Domingo, 26/04/2026

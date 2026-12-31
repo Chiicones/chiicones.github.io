@@ -1,6 +1,6 @@
 ﻿Title: Exposição Carnavalesco Canibalesco — Arte de Badu em Brasília
 Date: 2026-04-25
-Category: Exposição
+Category: Exposições e Museus
 Tags: arte contemporânea, exposição, gratuito, guará, bordado, pintura, carnaval, 25-04-2026
 Local: A Pilastra Galeria-Escola
 Data: Abertura 19/03 às 19h | Visitação: 20/03 a 25/04/2026

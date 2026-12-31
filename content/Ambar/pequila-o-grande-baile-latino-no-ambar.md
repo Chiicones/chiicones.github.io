@@ -1,7 +1,7 @@
 ﻿Title: Pequila — O Grande Baile Latino no Ãm.bar
 Date: 2026-03-21
-Category: Festa
-Tags: salsa, reggaeton, bachata, merengue, cúmbia, pop latino, asa sul, ambar, ingresso pago, 21-03-2026
+Category: Festas e Festivais
+Tags: salsa, reggaeton, bachata, merengue, cúmbia, pop latino, asa sul, ambar, ingresso pago, 21-03-2026, Festa
 Local: Ambar
 Data: 21/03/2026
 Horario: 18h às 2h

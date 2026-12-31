@@ -1,6 +1,6 @@
 ﻿Title: Thiago Ventura — Lado a Lado — Domingo
 Date: 2026-04-13
-Category: Stand-Up
+Category: Teatro e Palco
 Tags: stand-up, humor, thiago ventura, museu nacional, teatro caesb, 11-04-2026, 12-04-2026
 Local: Teatro Caesb
 Data: 11 e 12 de abril de 2026

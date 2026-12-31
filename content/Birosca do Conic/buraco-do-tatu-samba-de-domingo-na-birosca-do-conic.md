@@ -1,7 +1,7 @@
 ﻿Title: Buraco do Tatu — Samba de Domingo na Birosca do Conic
 Date: 2026-03-22
-Category: Festa
-Tags: samba, domingo, birosca, conic, lgbtqia+, ingresso pago, 22-03-2026
+Category: Festas e Festivais
+Tags: samba, domingo, birosca, conic, lgbtqia+, ingresso pago, 22-03-2026, Festa
 Local: Birosca do Conic
 Data: 22/03/2026
 Horario: 17h às 0h

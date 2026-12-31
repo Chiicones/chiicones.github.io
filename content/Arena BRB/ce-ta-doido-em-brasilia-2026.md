@@ -1,6 +1,6 @@
 ﻿Title: Cê Tá Doido em Brasília 2026
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, sertanejo, panda, ícaro & gilmar, humberto & ronaldo, mané garrincha, 25-04-2026
 Local: Arena BRB
 Data: 25/04/2026

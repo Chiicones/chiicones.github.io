@@ -1,6 +1,6 @@
 ﻿Title: Chá da Alice — Birosca do Conic
 Date: 2026-03-21
-Category: Festa
+Category: Festas e Festivais
 Tags: pop, festa, lgbtqia+, birosca, conic, ingresso pago, 21-03-2026
 Local: Birosca do Conic
 Data: 21/03/2026

@@ -1,7 +1,7 @@
 ﻿Title: inConcreto 26.3 — Techno e Darkpsy no Empório Zíngaro
 Date: 2026-03-21
-Category: Festa
-Tags: techno, darkpsy, hi-tech, psytrance, underground, setor comercial sul, ingresso pago, 21-03-2026
+Category: Festas e Festivais
+Tags: techno, darkpsy, hi-tech, psytrance, underground, setor comercial sul, ingresso pago, 21-03-2026, Festa
 Local: Emporio Zingaro
 Data: 21/03/2026
 Horario: 16h às 2h

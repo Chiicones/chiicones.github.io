@@ -1,7 +1,7 @@
 Title: Pint of Science — Publicar ou Empreender?
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, carreira academica, empreendedorismo, inovacao, butequim, 20-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, carreira academica, empreendedorismo, inovacao, butequim, 20-05-2026, Palestra
 Local: Butequim
 Data: 20 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h

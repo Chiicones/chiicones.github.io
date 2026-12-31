@@ -1,7 +1,7 @@
 Title: Pint of Science — Entre diferencas e potencialidades: um olhar sobre as neurodivergencias
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, neurodiversidade, inclusao, saude mental, vila madalena, planaltina, 19-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, neurodiversidade, inclusao, saude mental, vila madalena, planaltina, 19-05-2026, Palestra
 Local: Vila Madalena
 Data: 19 de maio de 2026
 Horario: Abertura 7h | Evento 7h30 as 21h30

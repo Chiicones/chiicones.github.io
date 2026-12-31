@@ -1,7 +1,7 @@
 ﻿Title: Gop Tun x Boogie Showcase — Birosca do Conic
 Date: 2026-03-28
-Category: Festa
-Tags: eletrônico, house, boogie, gop tun, birosca, conic, ingresso pago, 28-03-2026
+Category: Festas e Festivais
+Tags: eletrônico, house, boogie, gop tun, birosca, conic, ingresso pago, 28-03-2026, Festa
 Local: Birosca do Conic
 Data: 28/03/2026
 Horario: 22h às 6h

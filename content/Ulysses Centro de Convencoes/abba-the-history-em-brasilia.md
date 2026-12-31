@@ -1,6 +1,6 @@
 ﻿Title: ABBA The History em Brasília
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, tributo, abba, música, ulysses centro de convencoes, 28-03-2026
 Local: Ulysses Centro de Convencoes
 Data: 28/03/2026

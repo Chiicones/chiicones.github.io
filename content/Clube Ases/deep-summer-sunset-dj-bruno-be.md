@@ -1,6 +1,6 @@
 ﻿Title: Deep Summer Sunset — DJ Bruno Be
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: música eletrônica, deep summer sunset, bruno be, jord, carola, clube ases, 18-04-2026
 Local: Clube Ases
 Data: 18 de abril de 2026

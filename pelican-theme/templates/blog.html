@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Blog — {{ SITENAME }}{% endblock %}
+{% block content %}<div class="blog-wrap"><div class="blog-header"><h1>Blog</h1><p>Textos, reportagens e colunas sobre a cena cultural de Brasília</p></div>
+{% for a in articles if a.category.name=='Blog' %}<article class="blog-post"><div class="blog-post__meta"><a href="{{ SITEURL }}/{{ a.category.url }}" class="blog-post__cat">Blog</a><span class="blog-post__date">{{ a.locale_date }}</span></div>
+<h2 class="blog-post__title"><a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a></h2>
+<div class="blog-post__intro"><p>{{ a.content|striptags|truncate(200) }}</p></div>
+<a href="{{ SITEURL }}/{{ a.url }}" class="blog-post__leia-mais">Leia mais</a></article>{% endfor %}</div>{% endblock %}

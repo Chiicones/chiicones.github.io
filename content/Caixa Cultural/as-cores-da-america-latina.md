@@ -1,6 +1,6 @@
 ﻿Title: As Cores da América Latina
 Date: 2026-03-23
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, dança, cultura latina, caixa cultural, acessibilidade, libras, audiodescrição, 02-04-2026, 05-04-2026
 Local: Caixa Cultural Brasilia
 Data: 2 a 5 de abril

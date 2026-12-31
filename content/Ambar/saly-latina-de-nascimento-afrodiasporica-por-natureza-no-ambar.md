@@ -1,7 +1,7 @@
 ﻿Title: Saly — Latina de Nascimento, Afrodiaspórica por Natureza no Ãm.bar
 Date: 2026-03-28
-Category: Festa
-Tags: reggae, afrobeat, amapiano, funk, reggaeton, r&b, dancehall, asa sul, ambar, ingresso pago, 28-03-2026
+Category: Festas e Festivais
+Tags: reggae, afrobeat, amapiano, funk, reggaeton, r&b, dancehall, asa sul, ambar, ingresso pago, 28-03-2026, Festa
 Local: Ambar
 Data: 28/03/2026
 Horario: 18h às 2h

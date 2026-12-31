@@ -1,7 +1,7 @@
 ﻿Title: Dias de Espelunca com Pagode da Gigi
 Date: 2026-03-29
-Category: Festa
-Tags: pagode, samba, domingo, espelunca, asa sul, gratuito, cortesia, 29-03-2026
+Category: Festas e Festivais
+Tags: pagode, samba, domingo, espelunca, asa sul, gratuito, cortesia, 29-03-2026, Festa
 Local: Espelunca
 Data: 29/03/2026
 Horario: 16h às 22h30

@@ -1,7 +1,7 @@
 ﻿Title: Visita Especial ao Congresso Nacional — Aniversário de Brasília
 Date: 2026-04-20
-Category: Turismo/Cultural
-Tags: congresso nacional, visita guiada, realidade virtual, teatro, cúpulas, gratuito, aniversário de brasília, 20-04-2026, 21-04-2026
+Category: Passeios e Lazer
+Tags: congresso nacional, visita guiada, realidade virtual, teatro, cúpulas, gratuito, aniversário de brasília, 20-04-2026, 21-04-2026, Turismo
 Local: Congresso Nacional
 Data: 20 e 21 de abril de 2026
 Horario: 9h às 15h30

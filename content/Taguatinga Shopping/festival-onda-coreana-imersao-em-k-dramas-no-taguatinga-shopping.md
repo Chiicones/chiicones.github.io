@@ -1,7 +1,7 @@
 ﻿Title: Festival Onda Coreana — Imersão em K-dramas no Taguatinga Shopping
 Date: 2026-03-08
-Category: Festival
-Tags: cultura coreana, kpop, kbeauty, kdrama, taguatinga, taguatinga shopping, 08-03-2026, 06-03-2026, 07-03-2026
+Category: Festas e Festivais
+Tags: cultura coreana, kpop, kbeauty, kdrama, taguatinga, taguatinga shopping, 08-03-2026, 06-03-2026, 07-03-2026, Festival Cultural
 Local: Taguatinga Shopping
 Data: 
 Horario: 

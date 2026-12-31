@@ -1,7 +1,7 @@
 ﻿Title: Páscoa no Boulevard Shopping — O Mistério da Chave da Páscoa
 Date: 2026-03-23
-Category: Evento
-Tags: páscoa, infantil, gratuito, musical, caça aos chocolates, boulevard shopping, 28-03-2026
+Category: Passeios e Lazer
+Tags: páscoa, infantil, gratuito, musical, caça aos chocolates, boulevard shopping, 28-03-2026, Família
 Local: Boulevard Shopping
 Data: 28 de março de 2026
 Horario: 14h às 18h

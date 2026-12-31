@@ -1,7 +1,7 @@
 ﻿Title: Proibidão da Capital — Caio Hot, Txai Beats e Wachuma na Espelunca
 Date: 2026-03-27
-Category: Festa
-Tags: funk, baile, proibidão, espelunca, asa sul, ingresso pago, 27-03-2026
+Category: Festas e Festivais
+Tags: funk, baile, proibidão, espelunca, asa sul, ingresso pago, 27-03-2026, Festa
 Local: Espelunca
 Data: 27/03/2026
 Horario: 18h às 2h

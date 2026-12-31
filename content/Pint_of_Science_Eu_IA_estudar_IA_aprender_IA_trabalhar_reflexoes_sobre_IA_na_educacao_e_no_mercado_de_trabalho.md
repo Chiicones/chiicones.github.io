@@ -1,7 +1,7 @@
 Title: Pint of Science — Eu IA estudar, IA aprender, IA trabalhar: reflexoes sobre IA na educacao e no mercado de trabalho
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, inteligencia artificial, educacao, mercado de trabalho, vila madalena, planaltina, 20-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, inteligencia artificial, educacao, mercado de trabalho, vila madalena, planaltina, 20-05-2026, Palestra
 Local: Vila Madalena
 Data: 20 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

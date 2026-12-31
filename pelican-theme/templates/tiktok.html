@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}TikTok BSB — Agenda DF{% endblock %}
+{% block head %}{% raw %}
+<style>
+.tiktok-wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 3rem 2rem 4rem;
+}
+.tiktok-wrap h1 {
+    font-family: var(--ff-display);
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    color: var(--ink);
+}
+.tiktok-subtitle {
+    font-size: 0.85rem;
+    color: var(--ink-light);
+    margin-bottom: 2rem;
+}
+.tiktok-embed-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+</style>
+{% endraw %}{% endblock %}
+{% block content %}{% raw %}
+<div class="tiktok-wrap">
+    <h1>TikTok BSB</h1>
+    <p class="tiktok-subtitle">Eventos em Brasília no TikTok</p>
+    <div class="tiktok-embed-wrap">
+        <!-- Cole aqui os embeds do TikTok -->
+        <p style="color: var(--ink-light); font-style: italic; font-size: 0.9rem;">
+            Embeds do TikTok aparecerão aqui.
+        </p>
+    </div>
+</div>
+{% endraw %}{% endblock %}

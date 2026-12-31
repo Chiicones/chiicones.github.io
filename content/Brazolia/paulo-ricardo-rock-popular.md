@@ -1,6 +1,6 @@
 ﻿Title: Paulo Ricardo — Rock Popular
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, rock, paulo ricardo, rpm, anos 80, brazólia, 15-05-2026
 Local: Brazolia
 Data: 15 de maio

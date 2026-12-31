@@ -1,7 +1,7 @@
 ﻿Title: A Comunidade do Arco-Íris — CCBB Brasília
 Date: 2026-03-29
-Category: Teatro
-Tags: teatro infantil, família, caio fernando abreu, ccbb, gratuito, ccbb brasilia, 29-03-2026, 22-03-2026, 23-03-2026, 24-03-2026, 25-03-2026, 26-03-2026, 27-03-2026, 28-03-2026
+Category: Teatro e Palco
+Tags: teatro infantil, família, caio fernando abreu, ccbb, gratuito, ccbb brasilia, 29-03-2026, 22-03-2026, 23-03-2026, 24-03-2026, 25-03-2026, 26-03-2026, 27-03-2026, 28-03-2026, Teatro
 Local: CCBB Brasilia
 Data: Até 29/03/2026
 Horario: Sex 16h · Sáb e Dom 11h e 16h

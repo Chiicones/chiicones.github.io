@@ -1,7 +1,7 @@
 ﻿Title: Bloquinho Farra — Show de Mellody e Acesso Gratuito na Beira do Lago Paranoá
 Date: 2026-03-22
-Category: Festa
-Tags: bloco, mellody, funk, lago paranoá, gratuito, ao ar livre, brasília, 22-03-2026
+Category: Festas e Festivais
+Tags: bloco, mellody, funk, lago paranoá, gratuito, ao ar livre, brasília, 22-03-2026, Festa
 Local: Lago Paranoa
 Data: 22/03/2026
 Horario: A partir das 12h

@@ -1,6 +1,6 @@
 ﻿Title: Isso é Jazz?! — Passo Largo Toca Rita Lee no Infinu
 Date: 2026-03-25
-Category: Show
+Category: Música
 Tags: jazz, rock, rita lee, instrumental, ao vivo, infinu, asa sul, ingresso pago, 25-03-2026
 Local: Espaco Infinu
 Data: 25/03/2026

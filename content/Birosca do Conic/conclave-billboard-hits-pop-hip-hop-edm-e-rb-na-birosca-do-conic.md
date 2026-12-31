@@ -1,7 +1,7 @@
 ﻿Title: Conclave Billboard Hits — Pop, Hip-Hop, EDM e R&B na Birosca do Conic
 Date: 2026-03-27
-Category: Festa
-Tags: pop, hip-hop, edm, r&b, anos 2000, nostalgia, birosca, conic, ingresso pago, 27-03-2026
+Category: Festas e Festivais
+Tags: pop, hip-hop, edm, r&b, anos 2000, nostalgia, birosca, conic, ingresso pago, 27-03-2026, Festa
 Local: Birosca do Conic
 Data: 27/03/2026
 Horario: 22h às 6h

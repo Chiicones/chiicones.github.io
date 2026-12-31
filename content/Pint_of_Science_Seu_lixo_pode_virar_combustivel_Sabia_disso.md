@@ -1,7 +1,7 @@
 Title: Pint of Science — Seu lixo pode virar combustivel. Sabia disso?
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, sustentabilidade, residuos, energia limpa, economia circular, butequim, 19-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, sustentabilidade, residuos, energia limpa, economia circular, butequim, 19-05-2026, Palestra
 Local: Butequim
 Data: 19 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

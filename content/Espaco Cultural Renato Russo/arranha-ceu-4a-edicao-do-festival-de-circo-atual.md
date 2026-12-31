@@ -1,6 +1,6 @@
 ﻿Title: Arranha-Céu — 4ª Edição do Festival de Circo Atual
 Date: 2026-03-08
-Category: Circo
+Category: Teatro e Palco
 Tags: circo, festival, solos, oficinas, 508 sul, espaco cultural renato russo, 08-03-2026, 06-03-2026, 07-03-2026
 Local: Espaco Cultural Renato Russo
 Data: 06 a 08/03/2026

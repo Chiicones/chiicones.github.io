@@ -1,6 +1,6 @@
 ﻿Title: Paixão do Cristo Negro de Samambaia
 Date: 2026-03-23
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, cultura popular, gratuito, samambaia, paixão de cristo, inclusão social, 03-04-2026
 Local: Cineteatro Veronica Moreno
 Data: 3 de abril de 2026

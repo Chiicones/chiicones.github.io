@@ -1,7 +1,7 @@
 ﻿Title: SESI Lab — Oficinas Athos Bulcão no Aniversário de Brasília
 Date: 2026-04-21
-Category: Oficina/Museu
-Tags: sesi lab, museu interativo, athos bulcão, oficinas, gratuito, aniversário de brasília, 21-04-2026
+Category: Exposições e Museus
+Tags: sesi lab, museu interativo, athos bulcão, oficinas, gratuito, aniversário de brasília, 21-04-2026, Oficina
 Local: SESI Lab
 Data: 21 de abril de 2026
 Horario: 10h às 18h

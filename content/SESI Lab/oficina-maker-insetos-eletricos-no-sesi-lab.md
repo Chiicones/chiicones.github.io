@@ -1,6 +1,6 @@
 ﻿Title: Oficina Maker — Insetos Elétricos no SESI Lab
 Date: 2026-03-22
-Category: Oficina
+Category: Palestras e Oficinas
 Tags: oficina, maker, robótica, inteligência artificial, insetos, sesi lab, gratuito, educativo, 22-03-2026
 Local: SESI Lab
 Data: 22/03/2026

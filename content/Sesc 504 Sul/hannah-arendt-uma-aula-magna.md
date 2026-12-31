@@ -1,6 +1,6 @@
 ﻿Title: Hannah Arendt — Uma Aula Magna
 Date: 2026-03-22
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, filosofia, hannah arendt, aula teatral, gratuito, sesc, sesc 504 sul, cidadania, 22-03-2026, 20-03-2026, 21-03-2026
 Local: Sesc 504 Sul
 Data: 20, 21 e 22/03/2026

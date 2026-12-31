@@ -1,6 +1,6 @@
 ﻿Title: Chão de Cores — Mercado Sul: memória, cultura e movimento
 Date: 2026-03-23
-Category: Exposição
+Category: Exposições e Museus
 Tags: exposição, gratuito, fotografia, cultura, mercado sul, taguatinga, ocupação cultural, 27-03-2026, 23-03-2026, 24-03-2026, 25-03-2026, 26-03-2026
 Local: Mercado Sul
 Data: Até 27/03/2026

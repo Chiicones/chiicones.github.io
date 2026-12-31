@@ -1,6 +1,6 @@
 ﻿Title: Uhnica Com Karol Figueiredo
 Date: 2026-04-25
-Category: Show
+Category: Música
 Tags: sábado, show, lah, 20260425
 Local: LAH
 Data: Sábado, 25/04/2026

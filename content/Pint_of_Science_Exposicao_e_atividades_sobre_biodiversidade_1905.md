@@ -1,7 +1,7 @@
 Title: Pint of Science — Exposicao e atividades sobre biodiversidade (19/05)
 Date: 05-15-26
-Category: Exposicao
-Tags: pint of science, ciencia, biodiversidade, exposicao, atividades, sesi lab, gratuito, 19-05-2026
+Category: Exposições e Museus
+Tags: pint of science, ciencia, biodiversidade, exposicao, atividades, sesi lab, gratuito, 19-05-2026, Exposição
 Local: SESI Lab
 Data: 19 de maio de 2026
 Horario: Abertura 14h | Evento 14h30 as 18h

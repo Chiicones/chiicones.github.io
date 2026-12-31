@@ -1,6 +1,6 @@
 ﻿Title: Exposição Métier — Keyte Marrone
 Date: 2026-04-13
-Category: Exposição
+Category: Exposições e Museus
 Tags: exposição, arte têxtil, keyte marrone, bordado, cultura lgbtqia+, espaço cultural renato russo, gratuito, 26-04-2026
 Local: Espaco Cultural Renato Russo
 Data: Até 26 de abril de 2026

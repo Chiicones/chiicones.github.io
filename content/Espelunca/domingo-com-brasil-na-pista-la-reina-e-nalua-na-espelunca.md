@@ -1,7 +1,7 @@
 ﻿Title: Domingo com Brasil na Pista — La Reina e Nalua na Espelunca
 Date: 2026-03-22
-Category: Festa
-Tags: música brasileira, discotecagem, vinil, espelunca, asa sul, gratuito, ingresso pago, 22-03-2026
+Category: Festas e Festivais
+Tags: música brasileira, discotecagem, vinil, espelunca, asa sul, gratuito, ingresso pago, 22-03-2026, Festa
 Local: Espelunca
 Data: 22/03/2026
 Horario: 16h às 22h30

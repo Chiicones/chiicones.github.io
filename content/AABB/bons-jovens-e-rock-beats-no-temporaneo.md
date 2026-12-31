@@ -1,6 +1,6 @@
 ﻿Title: Bons Jovens e Rock Beats no Temporaneo
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: rock, bons jovens, rock beats, temporaneo, aabb, 18-04-2026
 Local: AABB
 Data: 18 de abril de 2026

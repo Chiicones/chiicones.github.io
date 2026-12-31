@@ -1,6 +1,6 @@
 ﻿Title: Glue Trip Toca O 1st Disco Em Brasília
 Date: 2026-04-25
-Category: Show
+Category: Música
 Tags: sábado, show, infinu-comunidade-criativa, 20260425
 Local: Infinu Comunidade Criativa
 Data: Sábado, 25/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: 'O Concerto — Palhaçaria para Bebês' no Teatro Brasília Shopping
 Date: 2026-03-14
-Category: Família
+Category: Teatro e Palco
 Tags: teatro infantil, bebês, família, gratuito, palhaço, brasilia shopping
 Local: Brasilia Shopping
 Data: 14 de março

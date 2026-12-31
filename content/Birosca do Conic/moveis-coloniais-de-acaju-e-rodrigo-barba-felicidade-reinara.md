@@ -1,6 +1,6 @@
 ﻿Title: Móveis Coloniais de Acaju e Rodrigo Barba — Felicidade Reinará
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, rock, mpb, móveis coloniais de acaju, rodrigo barba, los hermanos, birosca do conic, 12-04-2026
 Local: Birosca do Conic
 Data: 12 de abril

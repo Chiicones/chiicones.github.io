@@ -1,6 +1,6 @@
 ﻿Title: Proibidão Da Capital Com Swag Do Cpx (Rj)
 Date: 2026-04-24
-Category: Funk
+Category: Música
 Tags: sexta, funk, espelunca, 20260424
 Local: Espelunca
 Data: Sexta, 24/04/2026

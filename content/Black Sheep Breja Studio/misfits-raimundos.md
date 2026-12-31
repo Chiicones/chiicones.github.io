@@ -1,6 +1,6 @@
 ﻿Title: Misfits & Raimundos
 Date: 2026-04-25
-Category: Rock
+Category: Música
 Tags: sábado, rock, black-sheep-breja-studio, 20260425
 Local: Black Sheep Breja Studio
 Data: Sábado, 25/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: Samba 90 Graus em Brasília
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: samba, pagode, chrigor, netinho de paula, marcio art, aabb, 10-04-2026
 Local: AABB
 Data: 10/04/2026

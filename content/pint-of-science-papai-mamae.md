@@ -2,9 +2,9 @@
 
 Date: 2026-05-15
 
-Category: Palestra
+Category: Palestras e Oficinas
 
-Tags: pint of science, ciência, biologia, reprodução, bar cambuí, 19-05-2026
+Tags: pint of science, ciência, biologia, reprodução, bar cambuí, 19-05-2026, Palestra
 
 Local: Cambui Bar
 

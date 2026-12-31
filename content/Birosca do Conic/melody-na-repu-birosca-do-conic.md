@@ -1,7 +1,7 @@
 ﻿Title: Melody na REPU — Birosca do Conic
 Date: 2026-04-11
-Category: Festa
-Tags: funk, pop, melody, birosca, conic, ingresso pago, lgbtqia+, 11-04-2026
+Category: Festas e Festivais
+Tags: funk, pop, melody, birosca, conic, ingresso pago, lgbtqia+, 11-04-2026, Festa
 Local: Birosca do Conic
 Data: 11/04/2026
 Horario: 22h às 6h

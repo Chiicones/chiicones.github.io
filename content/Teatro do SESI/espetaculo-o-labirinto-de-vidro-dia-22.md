@@ -1,6 +1,6 @@
 ﻿Title: Espetáculo "O Labirinto de Vidro" — dia 22
 Date: 2026-03-22
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, dança, espetáculo, ingresso pago, brasília, artes cênicas, 22-03-2026
 Local: Teatro do SESI
 Data: 22/03/2026

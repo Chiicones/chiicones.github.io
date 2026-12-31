@@ -1,6 +1,6 @@
 ﻿Title: Sesc + W3
 Date: 2026-04-13
-Category: Show
+Category: Música
 Tags: shows, gratuito, pagode, soul, mpb, arrocha, funk, àttøøxxá, rachel reis, mc rebecca, sesc 504 sul, 11-04-2026, 12-04-2026
 Local: Em frente ao Sesc da 504 Sul
 Data: 11 e 12 de abril de 2026

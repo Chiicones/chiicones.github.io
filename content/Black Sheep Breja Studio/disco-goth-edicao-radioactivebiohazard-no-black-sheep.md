@@ -1,7 +1,7 @@
 ﻿Title: Disco Goth — Edição Radioactive/Biohazard no Black Sheep
 Date: 2026-03-21
-Category: Festa
-Tags: goth, pós-punk, industrial, dark, asa norte, black sheep, ingresso pago, 21-03-2026
+Category: Festas e Festivais
+Tags: goth, pós-punk, industrial, dark, asa norte, black sheep, ingresso pago, 21-03-2026, Festa
 Local: Black Sheep Breja Studio
 Data: 21/03/2026
 Horario: 21h às 2h

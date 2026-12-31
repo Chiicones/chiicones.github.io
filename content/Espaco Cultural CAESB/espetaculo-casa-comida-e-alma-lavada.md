@@ -1,6 +1,6 @@
 ﻿Title: Espetáculo 'Casa Comida e Alma Lavada'
 Date: 2026-03-08
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, comédia, casamento, águas claras, espaco cultural caesb, 08-03-2026
 Local: Espaco Cultural CAESB
 Data: 08/03/2026

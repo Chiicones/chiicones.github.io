@@ -1,6 +1,6 @@
 ﻿Title: X Club
 Date: 2026-04-24
-Category: Funk
+Category: Música
 Tags: sexta, funk, birosca-do-conic, 20260424
 Local: Birosca do Conic
 Data: Sexta, 24/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: Real Circo — A Realeza Circense em Brasília
 Date: 2026-03-06
-Category: Circo
+Category: Teatro e Palco
 Tags: circo, família, espetáculo, arena brb, 06-03-2026
 Local: Arena BRB
 Data: A partir de 06/03/2026

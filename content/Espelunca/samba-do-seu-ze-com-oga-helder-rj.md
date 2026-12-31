@@ -1,7 +1,7 @@
 ﻿Title: Samba Do Seu Zé Com Ogã Helder (Rj)
 Date: 2026-04-26
-Category: Samba/Pagode
-Tags: domingo, samba-pagode, espelunca, 20260426
+Category: Música
+Tags: domingo, samba-pagode, espelunca, 20260426, Samba/Pagode
 Local: Espelunca
 Data: Domingo, 26/04/2026
 Horario: 17:00 às 23:00

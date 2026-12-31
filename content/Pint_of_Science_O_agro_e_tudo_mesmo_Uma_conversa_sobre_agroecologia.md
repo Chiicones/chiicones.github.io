@@ -1,7 +1,7 @@
 Title: Pint of Science — O agro e tudo mesmo? Uma conversa sobre agroecologia
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, agroecologia, sustentabilidade, agricultura, vila madalena, planaltina, 18-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, agroecologia, sustentabilidade, agricultura, vila madalena, planaltina, 18-05-2026, Palestra
 Local: Vila Madalena
 Data: 18 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

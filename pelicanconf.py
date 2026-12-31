@@ -36,7 +36,7 @@ MENUITEMS = [
 
 # ── Hero da home ──────────────────────────────────────────────────────────────
 HERO_EYEBROW   = 'Próximos Eventos'
-HERO_TITLE     = 'Seu Site de Eventos'
+HERO_TITLE     = 'Agenda DF'
 HERO_SUBTITLE  = 'A programação cultural de Brasília em um só lugar.'
 
 # ── Metadados extras dos artigos ──────────────────────────────────────────────
@@ -67,7 +67,7 @@ MAPA_SAVE_AS     = 'mapa.html'
 BLOG_SAVE_AS     = 'blog.html'
 
 # ── Paginação ─────────────────────────────────────────────────────────────────
-DEFAULT_PAGINATION = 12
+DEFAULT_PAGINATION = False
 
 # ── Arquivos estáticos ────────────────────────────────────────────────────────
 STATIC_PATHS = ['images', 'extra']
@@ -87,3 +87,6 @@ JINJA_GLOBALS = {'now': datetime.now(pytz.timezone('America/Sao_Paulo'))}
 import sys
 sys.path.insert(0, 'plugins')
 PLUGINS = ['search_index']
+CATEGORIAS = ['Música','Teatro e Palco','Festas e Festivais','Exposições e Museus','Palestras e Oficinas','Cinema','Feiras','Passeios e Lazer','Esporte']
+SUBCATEGORIAS = {'Música':['Rock','Metal','Samba/Pagode','Funk','Pop','Erudita'],'Teatro e Palco':['Teatro','Comédia','Stand-Up','Musical','Ópera','Dança','Circo'],
+  'Festas e Festivais':['Festa','Carnaval','Festival Cultural','Afro'],'Exposições e Museus':['Exposição','Oficina','Família'],'Palestras e Oficinas':['Palestra','Oficina'],'Passeios e Lazer':['Lazer','Turismo','Família']}

@@ -1,6 +1,6 @@
 ﻿Title: Um Dia Muito Especial — Reynaldo Gianecchini e Maria Casadevall
 Date: 2026-04-13
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, gianecchini, maria casadevall, adaptação, teatro unip, 11-04-2026, 12-04-2026
 Local: Teatro UNIP
 Data: 11 e 12 de abril de 2026

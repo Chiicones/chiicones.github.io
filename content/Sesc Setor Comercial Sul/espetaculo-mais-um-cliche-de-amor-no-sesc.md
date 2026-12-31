@@ -1,6 +1,6 @@
 ﻿Title: Espetáculo 'Mais Um Clichê De Amor' no Sesc
 Date: 2026-03-15
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, comédia romântica, sesc, asa sul, sesc setor comercial sul, 15-03-2026, 14-03-2026
 Local: Sesc Setor Comercial Sul
 Data: 14 e 15/03/2026

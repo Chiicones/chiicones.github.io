@@ -1,6 +1,6 @@
 ﻿Title: Alma Naidu — Jazz Contemporâneo Alemão no Infinu
 Date: 2026-03-28
-Category: Show
+Category: Música
 Tags: jazz, contemporâneo, alemanha, ao vivo, infinu, asa sul, ingresso pago, 28-03-2026
 Local: Espaco Infinu
 Data: 28/03/2026

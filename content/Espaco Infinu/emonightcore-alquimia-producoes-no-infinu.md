@@ -1,7 +1,7 @@
 ﻿Title: EmoNightCore — Alquimia Produções no Infinu
 Date: 2026-03-28
-Category: Festa
-Tags: emo, post-hardcore, alternativo, luz negra, neon, infinu, asa sul, ingresso pago, 28-03-2026
+Category: Festas e Festivais
+Tags: emo, post-hardcore, alternativo, luz negra, neon, infinu, asa sul, ingresso pago, 28-03-2026, Festa
 Local: Espaco Infinu
 Data: 28/03/2026
 Horario: 23h às 4h

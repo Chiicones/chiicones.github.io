@@ -1,6 +1,6 @@
 ﻿Title: 1ª Feira da Gestante 2026 no Pátio Brasil Shopping
 Date: 2026-03-15
-Category: Feira
+Category: Feiras
 Tags: feira, família, bebê, gratuito, asa sul, patio brasil shopping, 15-03-2026, 13-03-2026, 14-03-2026
 Local: Patio Brasil Shopping
 Data: 

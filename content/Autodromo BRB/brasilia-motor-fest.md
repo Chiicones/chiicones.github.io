@@ -1,6 +1,6 @@
 ﻿Title: Brasília Motor Fest
 Date: 2026-03-23
-Category: Evento
+Category: Passeios e Lazer
 Tags: automóveis, carros, exposição, autódromo, gratuito, família, 28-03-2026, 29-03-2026
 Local: Autodromo BRB
 Data: 28 e 29/03/2026

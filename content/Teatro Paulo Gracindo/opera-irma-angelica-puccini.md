@@ -1,6 +1,6 @@
 ﻿Title: Ópera Irmã Angélica — Puccini
 Date: 2026-04-17
-Category: Ópera
+Category: Teatro e Palco
 Tags: ópera, puccini, irmã angélica, música erudita, sesc gama, gratuito, 17-04-2026, 19-04-2026
 Local: Teatro Paulo Gracindo
 Data: 17 a 19 de abril de 2026

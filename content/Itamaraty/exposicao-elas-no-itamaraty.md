@@ -1,6 +1,6 @@
 ﻿Title: Exposição Elas no Itamaraty
 Date: 2026-03-23
-Category: Exposição
+Category: Exposições e Museus
 Tags: exposição, arte, mulheres, diplomacia, gratuito, itamaraty, 05-04-2026
 Local: Itamaraty
 Data: Até 5 de abril

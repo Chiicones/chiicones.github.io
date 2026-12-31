@@ -1,6 +1,6 @@
 ﻿Title: Cybershot 2000
 Date: 2026-04-25
-Category: Funk
+Category: Música
 Tags: sábado, funk, ambar, 20260425
 Local: Ambar
 Data: Sábado, 25/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: Violada do Quadradin
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: sertanejo, violada, modão, cota mil, 17-04-2026
 Local: Cota Mil
 Data: 17 de abril de 2026

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block head %}<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>{% raw %}#capa-mapa{height:65vh;width:100%;position:relative;z-index:0}@media(max-width:700px){#capa-mapa{height:42vh}}{% endraw %}</style>{% endblock %}
+{% block content %}
+{% set eventos = articles|rejectattr('category.name','equalto','Blog')|list %}
+<div id="capa-mapa"></div>
+<div class="filter-bar"><button class="filter-btn filter-btn--active" id="quando">Só próximos</button></div>
+<div class="filter-bar">
+<button class="filter-btn filter-btn--active" data-filter="todos">Todos</button>
+{% for nome in CATEGORIAS %}{% if eventos|selectattr('category.name','equalto',nome)|list %}<button class="filter-btn" data-filter="{{ nome }}">{{ nome }}</button>
+{% endif %}{% endfor %}</div>
+<div class="filter-bar" id="subfiltros"></div>
+<section class="events-section"><div class="container" id="events-container">
+{% for a in eventos %}
+<a href="{{ SITEURL }}/{{ a.url }}" class="ficha-card" data-ll="{% if a.latlng %}{{ a.latlng[0] }},{{ a.latlng[1] }}{% endif %}" data-dia="{{ a.date.strftime('%Y-%m-%d') }}" data-categoria="{{ a.category.name }}" data-subs="|{% for t in a.tags|default([]) %}{{ t.name|lower }}|{% endfor %}">
+<div class="ficha-card__header"><span class="ficha-card__cat">{{ a.category }}</span><h2 class="ficha-card__title">{{ a.title }}</h2></div>
+<div class="ficha-card__body">
+{% if a.local %}<div class="ficha-card__row"><span class="ficha-card__label">Local</span><span class="ficha-card__value">⊙ {{ a.local }}</span></div>{% endif %}
+{% if a.data %}<div class="ficha-card__row"><span class="ficha-card__label">Data do Evento</span><span class="ficha-card__value">🕐 {{ a.data }}{% if a.horario %} · {{ a.horario }}{% endif %}</span></div>{% endif %}
+{% if a.entrada %}<div class="ficha-card__row"><span class="ficha-card__label">Entrada</span><span class="ficha-card__value ficha-card__value--price">{{ a.entrada }}</span></div>{% endif %}
+</div></a>
+{% endfor %}
+<p class="filter-empty" id="filter-empty" style="display:none;">Nenhum evento encontrado para esta categoria.</p>
+</div></section>
+<script>
+(function(){
+var SUBS={{ SUBCATEGORIAS|tojson }};
+var cards=[].slice.call(document.querySelectorAll('#events-container .ficha-card'));
+var mapa=L.map('capa-mapa').setView([-15.79,-47.88],11);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(mapa);
+var pinos=L.layerGroup().addTo(mapa),proximos=true,d=new Date(),hoje=new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10);
+cards.sort(function(a,b){return a.dataset.dia.localeCompare(b.dataset.dia)}).forEach(function(c){document.getElementById('events-container').insertBefore(c,document.getElementById('filter-empty'))});
+function marcar(){pinos.clearLayers();var g={};cards.forEach(function(c){if(c.style.display!=='none'&&c.dataset.ll)(g[c.dataset.ll]=g[c.dataset.ll]||[]).push(c)});
+Object.keys(g).forEach(function(k){var box=document.createElement('div');box.style.cssText='max-height:180px;overflow:auto';g[k].forEach(function(c){var x=document.createElement('a');x.href=c.href;x.style.display='block';x.style.marginBottom='6px';x.textContent=c.querySelector('.ficha-card__title').textContent;box.appendChild(x)});
+L.circleMarker(k.split(',').map(Number),{radius:9+Math.min(g[k].length,8),weight:2,fillOpacity:.75}).bindPopup(box).addTo(pinos)})}
+var barra=document.getElementById('subfiltros'),cat='todos',sub='';
+function tem(c,s){return c.dataset.subs.indexOf('|'+s.toLowerCase()+'|')>-1}
+function mostrar(){var n=0;cards.forEach(function(c){var ok=(cat==='todos'||c.dataset.categoria===cat)&&(!sub||tem(c,sub))&&(!proximos||c.dataset.dia>=hoje);c.style.display=ok?'':'none';if(ok)n++});document.getElementById('filter-empty').style.display=n?'none':'block';marcar()}
+function botao(txt,ativo,fn){var b=document.createElement('button');b.className='filter-btn'+(ativo?' filter-btn--active':'');b.textContent=txt;b.onclick=fn;barra.appendChild(b)}
+function desenhar(){barra.innerHTML='';var l=(SUBS[cat]||[]).filter(function(s){return cards.some(function(c){return c.dataset.categoria===cat&&tem(c,s)})});
+if(l.length){[''].concat(l).forEach(function(s){botao(s||'Tudo',s===sub,function(){sub=s;desenhar();mostrar()})})}}
+document.querySelectorAll('.filter-bar [data-filter]').forEach(function(b){b.onclick=function(){document.querySelectorAll('.filter-bar [data-filter]').forEach(function(x){x.classList.remove('filter-btn--active')});b.classList.add('filter-btn--active');cat=b.dataset.filter;sub='';desenhar();mostrar()}})
+var q=document.getElementById('quando');q.onclick=function(){proximos=!proximos;q.classList.toggle('filter-btn--active',proximos);desenhar();mostrar()};
+mostrar();
+}());
+</script>
+{% endblock %}

@@ -1,7 +1,7 @@
 ﻿Title: Resenha Black Bom (RJ) — Conexão Charme no Ãm.bar
 Date: 2026-03-22
-Category: Festa
-Tags: charme, soul, hip hop, flashback, r\&b, freestyle, asa sul, ambar, ingresso pago, 22-03-2026
+Category: Festas e Festivais
+Tags: charme, soul, hip hop, flashback, r\&b, freestyle, asa sul, ambar, ingresso pago, 22-03-2026, Festa
 Local: Ambar
 Data: 22/03/2026
 Horario: 16h às 0h

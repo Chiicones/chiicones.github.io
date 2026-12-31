@@ -1,6 +1,6 @@
 ﻿Title: Miragem Feelings "Visão" — Risco Torto e V Nuvem no Black Sheep
 Date: 2026-03-25
-Category: Show
+Category: Música
 Tags: bandas, ao vivo, asa norte, black sheep, ingresso pago, música brasiliense, 25-03-2026
 Local: Black Sheep Breja Studio
 Data: 25/03/2026

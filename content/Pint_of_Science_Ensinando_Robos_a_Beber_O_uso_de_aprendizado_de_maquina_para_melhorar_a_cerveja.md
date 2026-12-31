@@ -1,7 +1,7 @@
 Title: Pint of Science — Ensinando Robos a Beber! O uso de aprendizado de maquina para melhorar a cerveja
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, inteligencia artificial, cerveja, aprendizado de maquina, bar cambui, 20-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, inteligencia artificial, cerveja, aprendizado de maquina, bar cambui, 20-05-2026, Palestra
 Local: Cambui Bar
 Data: 20 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

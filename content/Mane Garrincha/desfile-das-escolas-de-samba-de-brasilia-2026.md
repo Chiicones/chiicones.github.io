@@ -1,6 +1,6 @@
 ﻿Title: Desfile das Escolas de Samba de Brasília 2026
 Date: 2026-03-23
-Category: Carnaval
+Category: Festas e Festivais
 Tags: carnaval, escolas de samba, desfile, gratuito, mané garrincha, 27-03-2026, 30-03-2026, 28-03-2026, 29-03-2026
 Local: Mane Garrincha
 Data: 27 a 30/03/2026

@@ -1,6 +1,6 @@
 ﻿Title: Samba 90 Graus — Netinho de Paula, Chrigor e Márcio Art
 Date: 2026-04-13
-Category: Show
+Category: Música
 Tags: samba, pagode, netinho de paula, chrigor, márcio art, aabb, 10-04-2026
 Local: AABB
 Data: 10 de abril de 2026

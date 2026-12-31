@@ -1,6 +1,6 @@
 ﻿Title: Monólogo 'Terapia' com Marcelo Serrado
 Date: 2026-03-07
-Category: Teatro
+Category: Teatro e Palco
 Tags: monólogo, comédia, teatro, marcelo serrado, teatro unip, 07-03-2026
 Local: Teatro UNIP
 Data: 07/03/2026 às 20h

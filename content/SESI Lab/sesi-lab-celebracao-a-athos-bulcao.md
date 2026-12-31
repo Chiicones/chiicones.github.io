@@ -1,6 +1,6 @@
 ﻿Title: SESI Lab — Celebração a Athos Bulcão
 Date: 2026-04-17
-Category: Oficina
+Category: Palestras e Oficinas
 Tags: athos bulcão, oficina, aniversário de brasília, sesi lab, gratuito, 21-04-2026
 Local: SESI Lab
 Data: 21 de abril de 2026

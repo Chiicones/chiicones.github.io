@@ -1,6 +1,6 @@
 ﻿Title: Irmã Angélica — Ópera de Puccini no Sesc Ceilândia
 Date: 2026-03-29
-Category: Ópera
+Category: Teatro e Palco
 Tags: ópera, puccini, música clássica, entrada franca, sesc, ceilândia, elenco feminino, 29-03-2026, 19-04-2026, 28-03-2026
 Local: Sesc Ceilandia
 Data: 28 e 29/03/2026 | Temporada completa até 19/04/2026

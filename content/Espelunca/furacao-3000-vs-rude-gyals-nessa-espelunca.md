@@ -1,6 +1,6 @@
 ﻿Title: Furacão 3000 Vs Rude Gyals Nessa Espelunca
 Date: 2026-04-25
-Category: Funk
+Category: Música
 Tags: sábado, funk, espelunca, 20260425
 Local: Espelunca
 Data: Sábado, 25/04/2026

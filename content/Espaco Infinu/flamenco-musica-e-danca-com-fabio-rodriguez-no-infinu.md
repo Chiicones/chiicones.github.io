@@ -1,6 +1,6 @@
 ﻿Title: Flamenco — Música e Dança com Fábio Rodriguez no Infinu
 Date: 2026-03-22
-Category: Show
+Category: Música
 Tags: flamenco, dança, música espanhola, asa sul, infinu, ingresso pago, ao vivo, 22-03-2026
 Local: Espaco Infinu
 Data: 22/03/2026

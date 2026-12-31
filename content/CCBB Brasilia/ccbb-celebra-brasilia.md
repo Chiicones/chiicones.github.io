@@ -1,7 +1,7 @@
 ﻿Title: CCBB Celebra Brasilia
 Date: 2026-04-21
-Category: Festival Cultural
-Tags: ccbb, exposição, oficinas, circo, shows, meditação, gratuito, aniversário de brasília, 21-04-2026
+Category: Festas e Festivais
+Tags: ccbb, exposição, oficinas, circo, shows, meditação, gratuito, aniversário de brasília, 21-04-2026, Festival Cultural
 Local: CCBB Brasilia
 Data: 21 de abril de 2026
 Horario: 9h às 21h

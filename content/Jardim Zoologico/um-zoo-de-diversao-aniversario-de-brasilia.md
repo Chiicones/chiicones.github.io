@@ -1,7 +1,7 @@
 ﻿Title: Um Zoo de Diversão — Aniversário de Brasília
 Date: 2026-04-20
-Category: Lazer
-Tags: zoológico, animais, crianças, família, gratuito, aniversário de brasília, 20-04-2026, 21-04-2026
+Category: Passeios e Lazer
+Tags: zoológico, animais, crianças, família, gratuito, aniversário de brasília, 20-04-2026, 21-04-2026, Lazer
 Local: Jardim Zoologico
 Data: 20 e 21 de abril de 2026
 Horario: 9h às 16h

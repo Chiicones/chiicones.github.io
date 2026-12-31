@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }} — {{ SITENAME }}{% endblock %}
+{% block content %}<div class="blog-article-wrap"><a href="{{ SITEURL }}/blog.html" class="blog-article__back">← Blog</a>
+<div class="blog-article__meta"><a href="{{ SITEURL }}/{{ article.category.url }}" class="blog-article__cat">Blog</a><span class="blog-article__date">{{ article.locale_date }}</span></div>
+<h1 class="blog-article__title">{{ article.title }}</h1><hr class="blog-article__rule">
+<div class="blog-article__body">{{ article.content }}</div></div>{% endblock %}

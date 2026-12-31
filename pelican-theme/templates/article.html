@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}{{ article.title }} — {{ SITENAME }}{% endblock %}
+{% block content %}
+<div class="article-layout">
+<aside class="event-sidebar">
+{% if article.local or article.data or article.entrada %}<div class="infobox"><div class="infobox__header">Informações do Evento</div><div class="infobox__body">
+{% if article.local %}<div class="infobox__row"><span class="infobox__label">Local</span><span class="infobox__value"><span class="infobox__icon">⊙</span> <a href="{{ SITEURL }}/tag/{{ article.local|lower|replace(' ','-') }}.html" class="infobox__link">{{ article.local }}</a></span></div>{% endif %}
+{% if article.data %}<div class="infobox__row"><span class="infobox__label">Data do Evento</span><span class="infobox__value"><span class="infobox__icon">🕐</span> {{ article.data }}{% if article.horario %} · {{ article.horario }}{% endif %}</span></div>{% endif %}
+{% if article.entrada %}<div class="infobox__row"><span class="infobox__label">Entrada</span><span class="infobox__value">{{ article.entrada }}</span></div>{% endif %}
+</div></div>{% endif %}
+<div class="sidebar-tags" style="margin-top:1rem;">{% for t in article.tags %}<a href="{{ SITEURL }}/{{ t.url }}" class="tag tag--small">{{ t }}</a> {% endfor %}</div>
+</aside>
+<article class="article-main">
+<header class="article-header"><a href="{{ SITEURL }}/{{ article.category.url }}" class="tag tag--category">{{ article.category }}</a>
+<h1 class="article-title">{{ article.title }}</h1><time class="article-date" datetime="{{ article.date.isoformat() }}">{{ article.locale_date }}</time></header>
+<div class="article-content">{{ article.content }}</div>
+<footer class="article-footer"><a href="{{ SITEURL }}/" class="back-link">← Voltar aos eventos</a></footer>
+</article></div>
+{% endblock %}

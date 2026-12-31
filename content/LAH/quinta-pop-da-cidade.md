@@ -1,6 +1,6 @@
 ﻿Title: Quinta + Pop Da Cidade
 Date: 2026-04-23
-Category: Pop
+Category: Música
 Tags: quinta, pop, lah, 20260423
 Local: LAH
 Data: Quinta, 23/04/2026

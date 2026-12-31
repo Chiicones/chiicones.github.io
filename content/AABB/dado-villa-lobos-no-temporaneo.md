@@ -1,6 +1,6 @@
 ﻿Title: Dado Villa Lobos no Temporaneo
 Date: 2026-04-17
-Category: Show
+Category: Música
 Tags: rock, dado villa lobos, legião urbana, distintos filhos, temporaneo, aabb, aniversário de brasília, 20-04-2026
 Local: AABB
 Data: 20 de abril de 2026

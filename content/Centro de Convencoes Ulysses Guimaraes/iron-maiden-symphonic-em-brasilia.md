@@ -1,6 +1,6 @@
 ﻿Title: Iron Maiden Symphonic em Brasília
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, tributo, iron maiden, rock, sinfônico, ulysses centro de convenções, 18-04-2026
 Local: Centro de Convencoes Ulysses Guimaraes
 Data: 18/04/2026

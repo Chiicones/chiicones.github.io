@@ -1,6 +1,6 @@
 ﻿Title: Móveis Coloniais de Acaju + Rodrigo Barba
 Date: 2026-04-13
-Category: Show
+Category: Música
 Tags: show, móveis coloniais de acaju, rodrigo barba, los hermanos, birosca do conic, 12-04-2026
 Local: Birosca do Conic
 Data: 12 de abril de 2026

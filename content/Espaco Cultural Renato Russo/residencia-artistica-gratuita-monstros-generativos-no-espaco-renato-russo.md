@@ -1,7 +1,7 @@
 ﻿Title: Residência Artística Gratuita — Monstros Generativos no Espaço Renato Russo
 Date: 2026-03-30
-Category: Residência Artística
-Tags: residência artística, gratuito, teatro, criação cênica, inteligência artificial, espaco cultural renato russo, grupo liquidificador, 508 sul, 30-03-2026, 31-03-2026, 01-04-2026, 02-04-2026, 03-04-2026, 04-04-2026, 05-04-2026, 06-04-2026, 07-04-2026, 08-04-2026
+Category: Palestras e Oficinas
+Tags: residência artística, gratuito, teatro, criação cênica, inteligência artificial, espaco cultural renato russo, grupo liquidificador, 508 sul, 30-03-2026, 31-03-2026, 01-04-2026, 02-04-2026, 03-04-2026, 04-04-2026, 05-04-2026, 06-04-2026, 07-04-2026, 08-04-2026, Oficina
 Local: Espaco Cultural Renato Russo
 Data: 30/03 a 08/04/2026 — seis encontros
 Horario: 14h às 18h (30, 31/03 | 01, 06, 07, 08/04)

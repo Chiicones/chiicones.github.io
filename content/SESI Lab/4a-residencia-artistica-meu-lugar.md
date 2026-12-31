@@ -1,7 +1,7 @@
 ﻿Title: 4ª Residência Artística MEU LUGAR
 Date: 2026-04-13
-Category: Oficina/Residência
-Tags: arte, tecnologia, programação criativa, dança 3d, sesi lab, gratuito, 30-05-2026
+Category: Palestras e Oficinas
+Tags: arte, tecnologia, programação criativa, dança 3d, sesi lab, gratuito, 30-05-2026, Oficina
 Local: SESI Lab
 Data: Até 30 de maio de 2026
 Horario: Ver programação no Instagram

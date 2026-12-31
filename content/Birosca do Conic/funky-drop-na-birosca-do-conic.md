@@ -1,7 +1,7 @@
 ﻿Title: FUNKY + DROP na Birosca do Conic
 Date: 2026-03-21
-Category: Festa
-Tags: funk, eletrônico, drop, conic, asa sul, ingresso pago, balada, brasília, 21-03-2026
+Category: Festas e Festivais
+Tags: funk, eletrônico, drop, conic, asa sul, ingresso pago, balada, brasília, 21-03-2026, Festa
 Local: Birosca do Conic
 Data: 21/03/2026
 Horario: A partir das 23h

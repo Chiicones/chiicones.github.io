@@ -1,6 +1,6 @@
 ﻿Title: 52 Anos do Planetário de Brasília — Programação Especial
 Date: 2026-03-15
-Category: Família
+Category: Exposições e Museus
 Tags: ciência, família, gratuito, tecnologia, planetário, planetario de brasilia, 15-03-2026
 Local: Planetario de Brasilia
 Data: 15/03/2026

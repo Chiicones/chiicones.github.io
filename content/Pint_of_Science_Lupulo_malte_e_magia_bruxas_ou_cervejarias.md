@@ -1,7 +1,7 @@
 Title: Pint of Science — Lupulo, malte e magia: bruxas ou cervejarias?
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, cerveja, historia, cultura, aquilombar, 19-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, cerveja, historia, cultura, aquilombar, 19-05-2026, Palestra
 Local: AQUILOMBAR
 Data: 19 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

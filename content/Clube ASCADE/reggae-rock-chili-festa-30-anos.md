@@ -1,6 +1,6 @@
 ﻿Title: Reggae Rock Chili Festa — 30 anos
 Date: 2026-04-13
-Category: Festa
+Category: Festas e Festivais
 Tags: reggae, rock, festa, cidade roots, da ghama, natiruts, clube ascade, 11-04-2026
 Local: Clube Ascade
 Data: 11 de abril de 2026

@@ -1,6 +1,6 @@
 ﻿Title: Festival Música Urbana
 Date: 2026-03-23
-Category: Show
+Category: Música
 Tags: show, rock, capital inicial, nando reis, chico chico, arena nilson nelson, 25-04-2026
 Local: Arena BRB
 Data: 25/04/2026

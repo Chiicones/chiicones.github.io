@@ -1,6 +1,6 @@
 ﻿Title: Conselhos Amorosos — Stand-up Comedy com Osmar Campbell
 Date: 2026-03-07
-Category: Comédia
+Category: Teatro e Palco
 Tags: stand-up, comédia, humor, relacionamento, aplausos clube de comedia, 07-03-2026
 Local: Aplausos Clube de Comedia
 Data: 07/03/2026

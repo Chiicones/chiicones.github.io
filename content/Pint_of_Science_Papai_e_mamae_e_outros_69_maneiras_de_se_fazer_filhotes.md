@@ -1,7 +1,7 @@
 Title: Pint of Science — Papai e mamae... e outros 69 maneiras de se fazer filhotes
 Date: 05-15-26
-Category: Palestra
-Tags: pint of science, ciencia, biologia, reproducao, bar cambui, 19-05-2026
+Category: Palestras e Oficinas
+Tags: pint of science, ciencia, biologia, reproducao, bar cambui, 19-05-2026, Palestra
 Local: Cambui Bar
 Data: 19 de maio de 2026
 Horario: Abertura 19h | Evento 19h30 as 21h30

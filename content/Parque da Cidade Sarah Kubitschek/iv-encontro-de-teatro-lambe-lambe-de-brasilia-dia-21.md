@@ -1,7 +1,7 @@
 ﻿Title: IV Encontro de Teatro Lambe-Lambe de Brasília - dia 21
 Date: 2026-03-21
-Category: Teatro
-Tags: teatro lambe-lambe, teatro de animação, gratuito, ao ar livre, brasília, boneco, miniatura, 21-03-2026
+Category: Teatro e Palco
+Tags: teatro lambe-lambe, teatro de animação, gratuito, ao ar livre, brasília, boneco, miniatura, 21-03-2026, Teatro
 Local: Parque da Cidade Sarah Kubitschek
 Data: 21/03/2026
 Horario: Das 15h às 19h

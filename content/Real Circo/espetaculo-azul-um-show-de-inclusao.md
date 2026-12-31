@@ -1,6 +1,6 @@
 ﻿Title: Espetáculo Azul — Um Show de Inclusão
 Date: 2026-04-17
-Category: Circo
+Category: Teatro e Palco
 Tags: circo, inclusão, autismo, tdah, acessibilidade, real circo, 19-04-2026
 Local: Real Circo
 Data: 19 de abril de 2026

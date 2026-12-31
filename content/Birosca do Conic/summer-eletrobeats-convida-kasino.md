@@ -1,6 +1,6 @@
 ﻿Title: Summer Eletrobeats Convida Kasino
 Date: 2026-04-25
-Category: Show
+Category: Música
 Tags: sábado, show, birosca-do-conic, 20260425
 Local: Birosca do Conic
 Data: Sábado, 25/04/2026

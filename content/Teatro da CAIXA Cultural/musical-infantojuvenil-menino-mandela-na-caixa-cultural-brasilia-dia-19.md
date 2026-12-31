@@ -1,6 +1,6 @@
 ﻿Title: Musical Infantojuvenil "Menino Mandela" na CAIXA Cultural Brasília - dia 19
 Date: 2026-03-19
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, musical, infantojuvenil, nelson mandela, caixa cultural, educação, letramento racial, 19-03-2026
 Local: Teatro da CAIXA Cultural
 Data: 19/03/2026

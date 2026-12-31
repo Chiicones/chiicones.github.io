@@ -1,7 +1,7 @@
 ﻿Title: Feira da Goiaba 2026
 Date: 2026-03-23
-Category: Festa
-Tags: feira, goiaba, shows, israel & rodolffo, pablo, eduardo costa, brazlandia, gratuito, 04-04-2026, 12-04-2026, 05-04-2026, 06-04-2026, 07-04-2026, 08-04-2026, 09-04-2026, 10-04-2026, 11-04-2026
+Category: Festas e Festivais
+Tags: feira, goiaba, shows, israel & rodolffo, pablo, eduardo costa, brazlandia, gratuito, 04-04-2026, 12-04-2026, 05-04-2026, 06-04-2026, 07-04-2026, 08-04-2026, 09-04-2026, 10-04-2026, 11-04-2026, Festa
 Local: Brazlandia
 Data: 4 a 12/04/2026
 Horario: Em breve

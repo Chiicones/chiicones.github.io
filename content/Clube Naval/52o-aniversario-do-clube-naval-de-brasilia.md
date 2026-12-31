@@ -1,6 +1,6 @@
 ﻿Title: 52º Aniversário do Clube Naval de Brasília
 Date: 2026-03-23
-Category: Festa
+Category: Festas e Festivais
 Tags: aniversário, festa, open bar, clube naval, 28-03-2026
 Local: Clube Naval
 Data: 28/03/2026

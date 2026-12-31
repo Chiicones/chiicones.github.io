@@ -1,7 +1,7 @@
 ﻿Title: Jurema Dança — Música Radioativa na Espelunca
 Date: 2026-03-21
-Category: Festa
-Tags: eletrônica, coco, forró, nordestino, psicodélico, asa sul, espelunca, ingresso pago, 21-03-2026
+Category: Festas e Festivais
+Tags: eletrônica, coco, forró, nordestino, psicodélico, asa sul, espelunca, ingresso pago, 21-03-2026, Festa
 Local: Espelunca
 Data: 21/03/2026
 Horario: 18h às 3h

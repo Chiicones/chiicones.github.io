@@ -1,6 +1,6 @@
 ﻿Title: Baile Racional Com Nathal Oliveira
 Date: 2026-04-26
-Category: Show
+Category: Música
 Tags: domingo, show, infinu-comunidade-criativa, 20260426
 Local: Infinu Comunidade Criativa
 Data: Domingo, 26/04/2026

@@ -1,7 +1,7 @@
 ﻿Title: Tributo ao pianista Luiz de Moura Castro
 Date: 2026-04-17
-Category: Música Erudita
-Tags: música erudita, piano, tributo, luiz de moura castro, ctj hall, gratuito, 17-04-2026
+Category: Música
+Tags: música erudita, piano, tributo, luiz de moura castro, ctj hall, gratuito, 17-04-2026, Erudita
 Local: CTJ Hall
 Data: 17 de abril de 2026
 Horario: 19h

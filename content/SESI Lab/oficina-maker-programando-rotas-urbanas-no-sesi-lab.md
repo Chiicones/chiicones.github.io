@@ -1,6 +1,6 @@
 ﻿Title: Oficina Maker — Programando Rotas Urbanas no SESI Lab
 Date: 2026-03-22
-Category: Oficina
+Category: Palestras e Oficinas
 Tags: oficina, maker, programação, mobilidade urbana, tabuleiro, sustentabilidade, sesi lab, gratuito, educativo, 22-03-2026
 Local: SESI Lab
 Data: 22/03/2026

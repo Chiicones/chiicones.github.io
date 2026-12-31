@@ -1,7 +1,7 @@
 ﻿Title: Space Today Experience — Ciência e Cultura Geek na Arena Mané Garrincha
 Date: 2026-03-08
-Category: Festival
-Tags: geek, ciência, tecnologia, gratuito, cosplay, arena brb, 08-03-2026, 06-03-2026, 07-03-2026
+Category: Festas e Festivais
+Tags: geek, ciência, tecnologia, gratuito, cosplay, arena brb, 08-03-2026, 06-03-2026, 07-03-2026, Festival Cultural
 Local: Arena BRB
 Data: 06 a 08/03/2026
 Horario: Sex 14h–20h · Sáb–Dom 14h–21h

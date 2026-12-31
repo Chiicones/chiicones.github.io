@@ -1,7 +1,7 @@
 ﻿Title: Baile da Matrix — Lançamento de "Bug da Matrix" (Qnoiz e Trickster Beats) na Espelunca
 Date: 2026-03-28
-Category: Festa
-Tags: hip hop, rap, funk, funkhall, drum and bass, dancehall, espelunca, asa sul, ingresso pago, 28-03-2026
+Category: Festas e Festivais
+Tags: hip hop, rap, funk, funkhall, drum and bass, dancehall, espelunca, asa sul, ingresso pago, 28-03-2026, Festa
 Local: Espelunca
 Data: 28/03/2026
 Horario: 18h às 2h

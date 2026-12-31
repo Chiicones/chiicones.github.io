@@ -1,6 +1,6 @@
 ﻿Title: Espetáculo Azul — Artesanal Cia. de Teatro
 Date: 2026-04-17
-Category: Teatro
+Category: Teatro e Palco
 Tags: teatro, animação, neurodiversidade, infantil, caixa cultural, 17-04-2026, 19-04-2026
 Local: Caixa Cultural Brasilia
 Data: 17 a 19 de abril de 2026

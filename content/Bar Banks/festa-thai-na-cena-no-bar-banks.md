@@ -1,6 +1,6 @@
 ﻿Title: Festa Thai Na Cena no Bar Banks
 Date: 2026-03-21
-Category: Festa
+Category: Festas e Festivais
 Tags: festa, thai na cena, bar banks, asa norte, música, ingresso pago, brasília, 21-03-2026
 Local: Bar Banks
 Data: 21/03/2026

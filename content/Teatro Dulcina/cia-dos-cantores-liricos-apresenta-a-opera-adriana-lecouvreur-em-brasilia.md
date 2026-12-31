@@ -1,6 +1,6 @@
 ﻿Title: Cia dos Cantores Líricos apresenta a Ópera "Adriana Lecouvreur" em Brasília
 Date: 2026-03-21
-Category: Ópera
+Category: Teatro e Palco
 Tags: ópera, música clássica, cia dos cantores líricos, lírico, brasília, ingresso pago, 21-03-2026
 Local: Teatro Dulcina
 Data: 21/03/2026

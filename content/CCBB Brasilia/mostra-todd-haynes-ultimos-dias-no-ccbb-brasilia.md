@@ -1,7 +1,7 @@
 ﻿Title: Mostra Todd Haynes — Últimos Dias no CCBB Brasília
 Date: 2026-03-22
-Category: Exposição
-Tags: cinema, gratuito, ccbb, todd haynes, ccbb brasilia, 22-03-2026
+Category: Exposições e Museus
+Tags: cinema, gratuito, ccbb, todd haynes, ccbb brasilia, 22-03-2026, Exposição
 Local: CCBB Brasilia
 Data: Até 22/03/2026
 Horario: Confira horários pelo site

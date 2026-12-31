@@ -1,6 +1,6 @@
 ﻿Title: Mahmundi em Brasília — Lançamento do Álbum "Bem-vindos de Volta" no Infinu
 Date: 2026-03-22
-Category: Show
+Category: Música
 Tags: indie, eletrônico, lançamento de disco, infinu, asa sul, ingresso pago, ao vivo, 22-03-2026
 Local: Espaco Infinu
 Data: 22/03/2026

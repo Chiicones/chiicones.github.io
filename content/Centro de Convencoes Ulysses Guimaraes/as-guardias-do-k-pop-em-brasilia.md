@@ -1,6 +1,6 @@
 ﻿Title: As Guardiãs do K-Pop em Brasília
 Date: 2026-03-23
-Category: Musical
+Category: Teatro e Palco
 Tags: musical, k-pop, infantil, família, ulysses centro de convenções, 28-03-2026
 Local: Centro de Convencoes Ulysses Guimaraes
 Data: 28/03/2026

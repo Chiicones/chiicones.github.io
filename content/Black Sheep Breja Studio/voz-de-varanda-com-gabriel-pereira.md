@@ -1,6 +1,6 @@
 ﻿Title: Voz De Varanda Com Gabriel Pereira
 Date: 2026-04-24
-Category: Rock
+Category: Música
 Tags: sexta, rock, black-sheep-breja-studio, 20260424
 Local: Black Sheep Breja Studio
 Data: Sexta, 24/04/2026

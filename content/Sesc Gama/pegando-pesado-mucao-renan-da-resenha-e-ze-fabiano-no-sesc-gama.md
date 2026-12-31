@@ -1,6 +1,6 @@
 ﻿Title: Pegando Pesado — Mução, Renan da Resenha e Zé Fabiano no Sesc Gama
 Date: 2026-03-22
-Category: Comédia
+Category: Teatro e Palco
 Tags: stand up, comédia, nordestino, sesc gama, humor, ingresso pago, 22-03-2026
 Local: Sesc Gama
 Data: 22/03/2026

@@ -1,6 +1,6 @@
 ﻿Title: Josyara em Brasília — Novo Show no Infinu
 Date: 2026-03-29
-Category: Show
+Category: Música
 Tags: mpb, baiana, ao vivo, infinu, asa sul, ingresso pago, música autoral, 29-03-2026
 Local: Espaco Infinu
 Data: 29/03/2026

@@ -1,6 +1,6 @@
 ﻿Title: Zoo Animado 2026 — Teatro, Brinquedoteca e Educação Ambiental
 Date: 2026-03-08
-Category: Família
+Category: Passeios e Lazer
 Tags: zoológico, infantil, família, gratuito, educação ambiental, zoologico de brasilia, 08-03-2026, 06-03-2026, 07-03-2026
 Local: Zoologico de Brasilia
 Data: 06 a 08/03/2026

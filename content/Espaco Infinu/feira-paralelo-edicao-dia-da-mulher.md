@@ -1,6 +1,6 @@
 ﻿Title: Feira Paralelo — Edição Dia da Mulher
 Date: 2025-03-09
-Category: Feira
+Category: Feiras
 Tags: feira, gratuito, mulheres, artesanato, espaco infinu, 09-03-2025, 08-03-2025
 Local: Espaco Infinu
 Data: 08 e 09/03/2025

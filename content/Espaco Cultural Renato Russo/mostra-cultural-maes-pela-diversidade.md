@@ -1,6 +1,6 @@
 ﻿Title: Mostra Cultural Mães Pela Diversidade
 Date: 2026-04-13
-Category: Evento Cultural
+Category: Palestras e Oficinas
 Tags: lgbtqia+, diversidade, oficinas, rodas de conversa, espaço cultural renato russo, gratuito, 10-04-2026, 12-04-2026
 Local: Espaco Cultural Renato Russo
 Data: 10 a 12 de abril de 2026

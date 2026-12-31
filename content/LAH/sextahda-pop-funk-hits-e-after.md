@@ -1,6 +1,6 @@
 ﻿Title: Sextahda Pop, Funk & Hits E After
 Date: 2026-04-24
-Category: Funk
+Category: Música
 Tags: sexta, funk, lah, 20260424
 Local: LAH
 Data: Sexta, 24/04/2026

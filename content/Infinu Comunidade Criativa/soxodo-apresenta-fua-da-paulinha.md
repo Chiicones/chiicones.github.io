@@ -1,6 +1,6 @@
 ﻿Title: Sóxodó Apresenta Fuá Da Paulinha
 Date: 2026-04-24
-Category: Show
+Category: Música
 Tags: sexta, show, infinu-comunidade-criativa, 20260424
 Local: Infinu Comunidade Criativa
 Data: Sexta, 24/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: Domingão Super Fun + After Pista Livre
 Date: 2026-04-26
-Category: Show
+Category: Música
 Tags: domingo, show, lah, 20260426
 Local: LAH
 Data: Domingo, 26/04/2026

@@ -1,6 +1,6 @@
 ﻿Title: Transbordar o mundo — os olhares de Tarsila do Amaral
 Date: 2026-04-17
-Category: Exposição
+Category: Exposições e Museus
 Tags: exposição, tarsila do amaral, arte, modernismo, centro cultural tcu, gratuito, 10-05-2026
 Local: Centro Cultural TCU
 Data: Até 10 de maio de 2026

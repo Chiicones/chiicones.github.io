@@ -1,6 +1,6 @@
 ﻿Title: Turnê Bolshoi Brasil CAIXA — Gala Bolshoi e Carmen
 Date: 2026-04-13
-Category: Dança
+Category: Teatro e Palco
 Tags: dança, balé, bolshoi, carmen, gala, caixa cultural, 10-04-2026
 Local: Caixa Cultural Brasilia
 Data: 10 de abril de 2026

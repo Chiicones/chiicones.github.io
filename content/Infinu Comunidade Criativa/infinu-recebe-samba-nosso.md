@@ -1,7 +1,7 @@
 ﻿Title: Infinu Recebe Samba Nosso
 Date: 2026-04-23
-Category: Samba/Pagode
-Tags: quinta, samba-pagode, infinu-comunidade-criativa, 20260423
+Category: Música
+Tags: quinta, samba-pagode, infinu-comunidade-criativa, 20260423, Samba/Pagode
 Local: Infinu Comunidade Criativa
 Data: Quinta, 23/04/2026
 Horario: 20:00 às 23:00

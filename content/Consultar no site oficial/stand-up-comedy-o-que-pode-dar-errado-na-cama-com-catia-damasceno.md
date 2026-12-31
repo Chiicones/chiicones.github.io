@@ -1,6 +1,6 @@
 ﻿Title: Stand Up Comedy — "O Que Pode Dar Errado na Cama?" com Cátia Damasceno
 Date: 2026-03-21
-Category: Comédia
+Category: Teatro e Palco
 Tags: stand up, comédia, sexualidade, ingresso pago, brasília, 21-03-2026
 Local: Consultar no site oficial
 Data: 21/03/2026
