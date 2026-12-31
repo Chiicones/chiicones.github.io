@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pelican==4.12.0 markdown==3.11.2 pytz
-      - run: pelican content -s pelicanconf.py -o site
+      - run: mkdir -p site && pelican content -s pelicanconf.py -o site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
