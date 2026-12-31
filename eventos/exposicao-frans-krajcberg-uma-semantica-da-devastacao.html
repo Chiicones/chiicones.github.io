@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exposição Frans Krajcberg — Uma Semântica da Devastação — Agenda DF</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://chiicones.github.io/theme/css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="https://chiicones.github.io/" class="site-logo">
+                <span class="logo-mark">✦</span>
+                <span class="site-name">Agenda DF</span>
+            </a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav" id="main-nav">
+<a href="/">Eventos</a>
+<a href="/agenda.html">Agenda</a>
+<a href="/mapa.html">Mapa</a>
+<a href="/pages/busca.html">Busca</a>
+<a href="/blog.html">Blog</a>
+<a href="/pages/sobre.html">Sobre</a>
+</nav>
+        </div>
+    </header>
+
+    <main>
+<div class="article-layout">
+<aside class="event-sidebar">
+<div class="infobox"><div class="infobox__header">Informações do Evento</div><div class="infobox__body">
+<div class="infobox__row"><span class="infobox__label">Local</span><span class="infobox__value"><span class="infobox__icon">⊙</span> <a href="https://chiicones.github.io/tag/caixa-cultural-brasília.html" class="infobox__link">Caixa Cultural Brasília</a></span></div><div class="infobox__row"><span class="infobox__label">Data do Evento</span><span class="infobox__value"><span class="infobox__icon">🕐</span> Até 10/01/2027 · Ter–Dom 9h às 21h</span></div><div class="infobox__row"><span class="infobox__label">Entrada</span><span class="infobox__value">Entrada gratuita</span></div></div></div><div class="sidebar-tags" style="margin-top:1rem;"><a href="https://chiicones.github.io/tag/exposicao.html" class="tag tag--small">exposição</a> <a href="https://chiicones.github.io/tag/arte-contemporanea.html" class="tag tag--small">arte contemporânea</a> <a href="https://chiicones.github.io/tag/meio-ambiente.html" class="tag tag--small">meio ambiente</a> <a href="https://chiicones.github.io/tag/fotografia.html" class="tag tag--small">fotografia</a> <a href="https://chiicones.github.io/tag/gratuito.html" class="tag tag--small">gratuito</a> <a href="https://chiicones.github.io/tag/caixa-cultural-brasilia.html" class="tag tag--small">caixa cultural brasília</a> <a href="https://chiicones.github.io/tag/10-01-2027.html" class="tag tag--small">10-01-2027</a> </div>
+</aside>
+<article class="article-main">
+<header class="article-header"><a href="https://chiicones.github.io/categoria/exposicoes-e-museus.html" class="tag tag--category">Exposições e Museus</a>
+<h1 class="article-title">Exposição Frans Krajcberg — Uma Semântica da Devastação</h1><time class="article-date" datetime="2027-01-10T00:00:00-03:00">10/01/2027</time></header>
+<div class="article-content"><p>Mostra gratuita na Caixa Cultural Brasília reúne 56 obras e 111 fotografias dedicadas à arte e preservação ambiental.</p>
+<p>Arte e consciência ecológica</p>
+<p>Com curadoria de Alejandra Muñoz, a exposição percorre a trajetória do artista Frans Krajcberg (1921–2017), destacando sua relação entre arte, natureza e consciência ecológica. Conta com audiodescrição e braille, além de classificação indicativa livre.</p>
+<p>Mais informações: https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/CAIXA-Cultural-Brasilia-apresenta-a-exposicao-Frans-Krajcberg-Uma-Semantica-da-Devastacao.aspx</p></div>
+<footer class="article-footer"><a href="https://chiicones.github.io/" class="back-link">← Voltar aos eventos</a></footer>
+</article></div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="footer-logo">✦</span>
+            <p>Agenda DF &mdash; Francisco</p>
+        </div>
+    </footer>
+
+    <script src="https://chiicones.github.io/theme/js/main.js"></script>
+    <script>
+    const toggle = document.getElementById('nav-toggle');
+    const nav    = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('nav--open');
+        toggle.classList.toggle('nav-toggle--open', open);
+        toggle.setAttribute('aria-expanded', open);
+    });
+    // Fecha ao clicar em um link
+    nav.querySelectorAll('a').forEach(a =>
+        a.addEventListener('click', () => {
+            nav.classList.remove('nav--open');
+            toggle.classList.remove('nav-toggle--open');
+            toggle.setAttribute('aria-expanded', false);
+        })
+    );
+    </script>
+</body>
+</html>
