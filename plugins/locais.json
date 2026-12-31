@@ -60,8 +60,8 @@
   -47.931
  ],
  "Congresso Nacional": [
-  -15.7998,
-  -47.8643
+  -15.7997,
+  -47.8642
  ],
  "Instituto Cervantes de Brasilia": [
   -15.798,
@@ -392,12 +392,12 @@
   -47.9661
  ],
  "CCBB Brasília": [
-  -15.794,
-  -47.8821
+  -15.8136,
+  -47.8383
  ],
  "Caixa Cultural Brasília": [
-  -15.796,
-  -47.887
+  -15.7991,
+  -47.879
  ],
  "Museu de Arte de Brasília (MAB)": [
   -15.7877,
@@ -442,5 +442,329 @@
  "Pedra Fundamental (Morro do Centenário)": [
   -15.6853,
   -47.6791
+ ],
+ "Palácio da Alvorada": [
+  -15.7926,
+  -47.8221
+ ],
+ "Casa de Chá": [
+  -15.8009,
+  -47.8608
+ ],
+ "Panteão da Pátria e da Liberdade Tancredo Neves": [
+  -15.8015,
+  -47.8603
+ ],
+ "Catedral Metropolitana Nossa Senhora Aparecida": [
+  -15.7983,
+  -47.8755
+ ],
+ "Palácio Itamaraty": [
+  -15.8007,
+  -47.8673
+ ],
+ "Teatro Nacional Cláudio Santoro": [
+  -15.7919,
+  -47.8813
+ ],
+ "Complexo Cultural da República": [
+  -15.7973,
+  -47.8781
+ ],
+ "Torre de TV": [
+  -15.7906,
+  -47.8931
+ ],
+ "Centro de Convenções Ulysses Guimarães": [
+  -15.7882,
+  -47.9006
+ ],
+ "Planetário de Brasília": [
+  -15.7877,
+  -47.8991
+ ],
+ "Estádio Nacional Mané Garrincha": [
+  -15.7836,
+  -47.8992
+ ],
+ "Memorial dos Povos Indígenas": [
+  -15.7849,
+  -47.9114
+ ],
+ "Palácio do Planalto": [
+  -15.799,
+  -47.8608
+ ],
+ "Supremo Tribunal Federal": [
+  -15.8022,
+  -47.8619
+ ],
+ "Palácio do Buriti": [
+  -15.7844,
+  -47.908
+ ],
+ "Catedral Militar Rainha da Paz": [
+  -15.7808,
+  -47.9243
+ ],
+ "Superquadra 308 Sul": [
+  -15.8143,
+  -47.9054
+ ],
+ "Cine Brasília": [
+  -15.8142,
+  -47.8995
+ ],
+ "Igrejinha Nossa Senhora de Fátima": [
+  -15.8141,
+  -47.9037
+ ],
+ "Quartel-General do Exército": [
+  -15.7744,
+  -47.9187
+ ],
+ "Concha Acústica": [
+  -15.7868,
+  -47.8371
+ ],
+ "Ponte JK": [
+  -15.8229,
+  -47.83
+ ],
+ "Santuário Dom Bosco": [
+  -15.8007,
+  -47.8947
+ ],
+ "Templo da Boa Vontade": [
+  -15.8242,
+  -47.9294
+ ],
+ "Torre de TV Digital": [
+  -15.6992,
+  -47.8296
+ ],
+ "Universidade de Brasília (UnB)": [
+  -15.7634,
+  -47.8692
+ ],
+ "Chapada Imperial": [
+  -15.5601,
+  -48.1072
+ ],
+ "Lago Paranoá": [
+  -15.8326,
+  -47.8477
+ ],
+ "Cachoeira Saia Velha": [
+  -16.049,
+  -47.9387
+ ],
+ "Parque da Cidade Dona Sarah Kubitschek": [
+  -15.8018,
+  -47.9117
+ ],
+ "Parque Nacional de Brasília (Água Mineral)": [
+  -15.7424,
+  -47.921
+ ],
+ "Parque de Uso Múltiplo da Asa Sul": [
+  -15.8359,
+  -47.9148
+ ],
+ "Parque Olhos d'Água": [
+  -15.7433,
+  -47.8851
+ ],
+ "Parque Ecológico Dom Bosco": [
+  -15.7978,
+  -47.8116
+ ],
+ "Parque Ecológico de Águas Claras": [
+  -15.836,
+  -48.0252
+ ],
+ "Parque Vivencial do Anfiteatro Natural do Lago Sul": [
+  -15.8368,
+  -47.8635
+ ],
+ "Parque de Uso Múltiplo do Lago Norte": [
+  -15.7287,
+  -47.8931
+ ],
+ "Jardim Botânico de Brasília": [
+  -15.8612,
+  -47.8287
+ ],
+ "Jardim Zoológico de Brasília": [
+  -15.8446,
+  -47.9433
+ ],
+ "Espaço Israel Pinheiro": [
+  -15.8014,
+  -47.8577
+ ],
+ "Museu da OAB": [
+  -15.8051,
+  -47.8809
+ ],
+ "Câmara Legislativa do Distrito Federal": [
+  -15.787,
+  -47.9111
+ ],
+ "Pavilhão Nacional (Mastro da Bandeira)": [
+  -15.801,
+  -47.859
+ ],
+ "Praça dos Três Poderes": [
+  -15.8007,
+  -47.861
+ ],
+ "Palácio da Justiça": [
+  -15.7975,
+  -47.8658
+ ],
+ "Ermida Dom Bosco": [
+  -15.7983,
+  -47.8095
+ ],
+ "Mosteiro de São Bento": [
+  -15.7978,
+  -47.8017
+ ],
+ "Unipaz": [
+  -15.9227,
+  -47.9866
+ ],
+ "Paraíso na Terra": [
+  -15.6019,
+  -48.1599
+ ],
+ "Vale do Amanhecer": [
+  -15.685,
+  -47.662
+ ],
+ "Santuário Menino Jesus de Praga": [
+  -15.6821,
+  -48.1934
+ ],
+ "Capela São Francisco de Assis": [
+  -15.9652,
+  -48.104
+ ],
+ "Comunhão Espírita de Brasília": [
+  -15.8147,
+  -47.8872
+ ],
+ "Federação Espírita Brasileira": [
+  -15.777,
+  -47.8738
+ ],
+ "Igreja Messiânica Mundial do Brasil": [
+  -15.7534,
+  -47.8819
+ ],
+ "Igreja Adventista do Sétimo Dia (Central)": [
+  -15.8292,
+  -47.9044
+ ],
+ "Igreja Batista Central de Brasília": [
+  -15.8119,
+  -47.8846
+ ],
+ "Mesquita do Centro Islâmico do Brasil": [
+  -15.7533,
+  -47.8994
+ ],
+ "Oratório do Soldado": [
+  -15.7749,
+  -47.926
+ ],
+ "Santuário de Schoenstatt": [
+  -15.7034,
+  -47.8248
+ ],
+ "Templo Shin Budista Terra Pura": [
+  -15.8296,
+  -47.9251
+ ],
+ "Templo da Rosa-Cruz": [
+  -15.7394,
+  -47.8994
+ ],
+ "Templo Seicho-No-Ie do Brasil": [
+  -15.8121,
+  -47.8876
+ ],
+ "Cidade Eclética": [
+  -15.8652,
+  -48.3302
+ ],
+ "Praça dos Cristais": [
+  -15.7732,
+  -47.9212
+ ],
+ "Complexo Cultural Funarte": [
+  -15.7886,
+  -47.894
+ ],
+ "Eixão do Lazer": [
+  -15.7674,
+  -47.8823
+ ],
+ "Feira da Torre de TV": [
+  -15.79,
+  -47.8945
+ ],
+ "Museu dos Correios": [
+  -15.7967,
+  -47.8885
+ ],
+ "Museu da Imprensa Nacional": [
+  -15.794,
+  -47.9127
+ ],
+ "Espaço Cultural do Choro": [
+  -15.7892,
+  -47.8994
+ ],
+ "Pontão do Lago Sul": [
+  -15.8263,
+  -47.8734
+ ],
+ "Centro de Lazer Beira-Lago": [
+  -15.82,
+  -47.833
+ ],
+ "Vila Planalto": [
+  -15.793,
+  -47.848
+ ],
+ "Candangolândia": [
+  -15.853,
+  -47.951
+ ],
+ "Núcleo Bandeirante": [
+  -15.871,
+  -47.968
+ ],
+ "Formosa e Salto do Itiquira": [
+  -15.5372,
+  -47.3345
+ ],
+ "Pirenópolis": [
+  -15.8507,
+  -48.9592
+ ],
+ "Parque Estadual de Terra Ronca": [
+  -13.75,
+  -46.35
+ ],
+ "Chapada dos Veadeiros": [
+  -14.17,
+  -47.82
+ ],
+ "Alto Paraíso de Goiás": [
+  -14.133,
+  -47.51
  ]
 }

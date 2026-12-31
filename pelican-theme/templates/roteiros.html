@@ -1,7 +1,11 @@
 {% extends "base.html" %}
 {% block title %}Roteiros — {{ SITENAME }}{% endblock %}
 {% block content %}<div class="blog-wrap"><div class="blog-header"><h1>Roteiros</h1><p>Lugares para conhecer em Brasília em qualquer época</p></div>
-{% for tema in ['Histórico','Arquitetônico','Cívico','Natureza','Místico','Lazer'] %}
+{% for tema in ['Histórico','Arquitetônico','Cívico','Natureza','Místico','Lazer','Arredores'] %}
 {% set itens = [] %}{% for a in articles|sort(attribute='title') if a.category.name=='Lugares' and tema in a.tags|map('string')|list %}{% set _ = itens.append(a) %}{% endfor %}
 {% if itens %}<h2>{{ tema }}</h2>{% for a in itens %}<article class="blog-post"><h3 class="blog-post__title"><a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a></h3><p>{{ a.endereco }}</p></article>{% endfor %}{% endif %}
-{% endfor %}</div>{% endblock %}
+{% endfor %}<h2>Calendário fixo</h2><ul>
+<li>Troca da Bandeira: primeiro domingo do mês, 10h, Praça dos Três Poderes</li><li>Aniversário de Brasília: 21 de abril</li><li>Desfile da Independência: 7 de setembro</li><li>Missa de Cura e Libertação: dia 25, Catedral Militar</li><li>Missa de São Bento: dia 11, 19h30, Mosteiro de São Bento</li><li>Sino da Paz na Unipaz: 20 de março e 21 de setembro</li><li>Caminhada ao Santuário Menino Jesus de Praga: 20 de dezembro</li><li>Festas religiosas: Corpus Christi, Pentecostes (Taguaparque), Festa do Divino, Nossa Senhora Aparecida, Via Sacra do Morro da Capelinha, Rebanhão, Réveillon dos Orixás</li><li>Cultura e lazer: São João do Boi do Seu Teodoro, Festa de Iemanjá, Regata JK, Festival de Brasília do Cinema Brasileiro</li></ul>
+<h2>Dicas do guia</h2><ul>
+<li>Conheça a cidade a pé, de bicicleta ou pela orla do lago, reparando nas quatro escalas: monumental, gregária, residencial e bucólica.</li><li>Muitos atrativos têm visitação gratuita.</li><li>Lembranças e livros sobre JK e Brasília: Memorial JK e Arquivo Público.</li><li>Filmes sobre a construção: Memorial JK e Museu Vivo da Memória Candanga.</li><li>Há passeios de barco e festas no Lago Paranoá.</li><li>Observe o pôr do sol e as orquídeas do cerrado; o ecoturismo inclui trilhas, cavalgadas e observação de aves.</li></ul>
+</div>{% endblock %}

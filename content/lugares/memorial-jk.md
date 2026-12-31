@@ -1,7 +1,7 @@
 Title: Memorial JK
 Date: 2026-12-30
 Category: Lugares
-Tags: Histórico, Cívico, Lazer
+Tags: Histórico, Arquitetônico, Cívico, Lazer
 Local: Memorial JK
 Endereco: Eixo Monumental Oeste, Praça do Cruzeiro
 

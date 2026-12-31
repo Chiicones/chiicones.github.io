@@ -1,7 +1,7 @@
 Title: Espaço Lucio Costa
 Date: 2026-12-30
 Category: Lugares
-Tags: Histórico, Arquitetônico
+Tags: Histórico, Arquitetônico, Cívico
 Local: Espaço Lucio Costa
 Endereco: Praça dos Três Poderes
 
